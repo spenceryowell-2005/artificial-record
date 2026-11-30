@@ -1,0 +1,63 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Monday, November thirtieth. The theme today is showing your work. Two of the biggest names in AI each said, on the same day, here's what we're doing about the risks. And in both cases, the interesting part is who's checking.
+
+Let's start with Anthropic.
+
+Dario Amodei, the CEO, published an essay this morning. It's the second part of a series he calls "We Must Pace the Frontier." And the headline is a delay. Anthropic had planned to start pretraining its next model in November. Pretraining's the big first run, the one that costs the most and shapes everything after. Amodei says it's now pushed to January. At least six weeks.
+
+Why? His words, roughly: better security for the model's weights, and better alignment. Weights are the trained numbers, the thing that is the model. Alignment just means getting it to do what its makers intend. And he says, plainly, this wasn't a reaction to some incident. It was, in his framing, proactive.
+
+And he's moving people. The essay says dozens of technical staff have already shifted onto alignment, security, monitoring. More than a hundred more are on the way. Including some senior people from the capabilities teams. That's the part that makes it feel real. A delay is a sentence. Moving a hundred engineers is a budget.
+
+Now. The essay also asks for laws. Five principles. Mandatory testing by government or licensed outside groups. Evaluators embedded inside the labs, with the kind of access an employee has. And then the one that grabbed me. A speed limit on what he calls recursive self-improvement. That's AI building its own successor without humans in the loop. The idea is a waiting period, he says maybe sixty to ninety days at first, before a much more capable model can be used to improve the next one.
+
+Anthropic's own version of that? Fourteen days. He admits it's far shorter than what he'd want in law. Call it an experiment.
+
+So that's the company's account. Here's the independent one.
+
+A group called METR, an outside evaluator, published an assessment on November fifth. They had high-level access for about eleven weeks. Their estimate: Anthropic's progress on one capability index has been running at about one-point-nine times the old rate. With a wide margin. One-point-five to two-point-eight. And they think roughly eighty percent of that speed-up comes from AI itself helping.
+
+But here's the catch. METR says Anthropic had the right to redact. And that METR's own report left out, quote, "a majority of the evidence we found most informative." So the public has to take METR's judgment on faith. Anthropic's explanation is that the redactions protect information that could speed up other developers.
+
+Both things can be true. Still, it's a strange picture. A company asking for mandatory outside auditing, while the one outside audit we've got came back mostly blacked out. TechCrunch also notes a critic at the legal group LawAI who points at the gap between these essays and Anthropic's lobbying. We haven't read the Politico report on that, so I'll just say it's out there.
+
+Okay. Second story. Nvidia.
+
+Same theme. Different flavor. Nvidia announced today it's expanding its export-control compliance. Context first. Last Friday Bloomberg reported that Nvidia's newest Blackwell chips, which can't legally be exported to China, turned up at a data center in Shanghai. Showing up in financing documents from two Shanghai companies. That's Bloomberg's reporting. We haven't seen the documents.
+
+Today a Taiwanese server maker called Gigabyte said its own shipping records show the servers in question went first to a customer in Malaysia. Late last year. Gigabyte says it had the export permits. It says it doesn't know how the equipment got to China, and it calls itself a victim. It hasn't named the customer. And there's a Singapore company, Megaspeed, that's been mentioned in this saga. It denies wrongdoing. Nobody's shown a link between that company and Gigabyte's customer.
+
+So what's Nvidia doing? Three things. First, any non-U.S. neocloud, that's the smaller companies that rent out GPUs, has to run a tool called Fleet Intelligence. It lets a customer prove what a chip is and where it sits, so the Commerce Department can audit it. Nvidia says it covers over a hundred thousand data center GPUs today. Second, new jobs. A chief compliance officer who reports to the CEO and the board. The security chief now reports straight to the CEO. And a new vice president for national security. Third, Nvidia says it'll apply Commerce's new remote-access rules worldwide.
+
+One caveat, and it's a fair one. TechCrunch notes the tool doesn't send data to Nvidia, and it can't spot smuggled chips by itself. What it does is make it easier for regulators to check. That's a real step. It's not a wall.
+
+And Jensen Huang's got a busy week. TechCrunch says he's due before House committees Tuesday and the Senate Banking Committee Thursday. Our own search found closed-door House interviews in early December, and only a letter from the Senate side. So treat Thursday as unconfirmed.
+
+Third story, and it's smaller. But I like it.
+
+Google. For months, if you wanted to keep your search history, you also agreed to let Google train its AI on it. All or nothing. Today Google announced a separate switch. You keep the history, and opt out of the training. It's rolling out worldwide over the coming months.
+
+Google didn't say why. TechCrunch points out that the Electronic Frontier Foundation and the Consumer Federation of America had criticized the setup. And a law firm announced an investigation in August. Did that cause the change? Nobody's said so. But it's a pretty typical sequence.
+
+What we don't know yet is the default. If it's off until you go find it, most people will never touch it.
+
+One more. Apple.
+
+Apple named a long list of news publishers that will feed Siri's AI answers. The Associated Press, the BBC, CNN, The Guardian, The Washington Post, a bunch of local papers. Terms weren't disclosed. The Information reported that publishers get paid out of a shared revenue pool. That article's paywalled, so all we've seen is the headline. The split is the whole question, and it isn't public.
+
+The pattern's worth noticing, though. Pretty much every big AI company now has publisher deals. And most of them also have publisher lawsuits. Pay some, sue others, settle later. That's the market.
+
+And a quick note on what's real and what isn't, because a few things were floating around today. A supposed new China Telecom model, we found the earlier version, not that one. A figure for Sierra's funding round that doesn't match the original reporting. And a claim about Amazon selling its chips to outsiders, which traces back to June talks. We left them out.
+
+So that's the day. Everyone's promising transparency. The question's always who gets to look.
+
+That's Artificial Record. The full edition, with every source, is at artificialrecord dot com.
