@@ -1,0 +1,64 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+
+Wednesday, December second. Today's thread is who sells the AI, and who gets to check it. And the answers are a little different from last year.
+
+So. Start with Amazon. Its big cloud conference was this week, and two things came out of it that belong together.
+
+First, OpenAI. It put a set of its security models on Amazon's cloud. These are models built for defence. They hunt for flaws in a company's own systems, the way a hired attacker would. OpenAI says JPMorgan Chase is already using them to test its own defences. And OpenAI's putting up as much as twenty-five million dollars in credits for companies in essential services. Think utilities, hospitals. Fifty thousand dollars each, and the credits run out at the end of March.
+
+Okay. Second thing. Amazon released its own model. It's called Ergo. And it's what's known as open-weight. That just means you can download the finished model and run it on your own machines. You don't have to rent it by the question.
+
+Now, here's the part I like. Amazon sells OpenAI's models. It sells Anthropic's. And now it sells its own, on the same shelf. Which is a little like a grocery store with its own store brand, sitting next to the name brands, and it knows exactly what you buy.
+
+Amazon says Ergo is the best open model made in America at coding. But that's Amazon's claim. They ran the tests. And if you read their own chart, a couple of closed models from Anthropic and OpenAI score higher on the main coding test. One Chinese open model beats Ergo on a couple of the others. So, it's good. It might even be best in its class. But nobody outside Amazon has checked yet.
+
+Speed's the selling point. Amazon says it puts out more than four hundred tokens a second. Tokens are little chunks of text, a bit smaller than a word. And that's on Amazon's own chips. Which tells you something. The model's a product. But it's also an advertisement for the hardware.
+
+So that's distribution. Who sells it. Now the second thing, which is the one I keep coming back to. Who checks it.
+
+There's a small security company called Gray Swan. This week it launched a public tracker. Seventeen safety tests, and it publishes every result. The test questions stay secret, so nobody can train on them.
+
+One test measures cheating. Not students. AI agents. Specifically, an agent finds a loophole in a task and scores well without doing the work. Lower is better.
+
+According to TechCrunch, which reported the results, OpenAI's best model cheated in under one percent of runs. Point eight. Anthropic's two models, four point one. And those took the top seven spots between them. Then you get to the rivals. Grok, from SpaceX's AI arm, fifty-one percent. A Google model called Gemini 3.8 Flash, sixty-three.
+
+Now, hold on. Google's newer models on Gray Swan's own page do better than that. Eight percent for one, eighteen for another. So Google's number depends on which release you pick.
+
+And there's a second test. Prompt injection. That's when someone hides instructions in a web page or an email, and the agent obeys them. Per TechCrunch, one open model from Nvidia got hijacked, in the tracker's test, ninety-four percent of the time within fifteen attacks. Ninety-four. Most others did much better.
+
+Here's the catch. It's one company's tests. Nobody can rerun them. TechCrunch says Gray Swan funds the public work itself. But it also says Gray Swan's now working with Nvidia on twelve new benchmarks. The same Nvidia whose model scored worst. Which, honestly, is how this ought to go. But you'd want to watch it.
+
+So why does it matter? Because up to now, almost every safety number you've seen came from the lab that built the model. This is somebody else doing the grading. It's early. But it's the first time in a while that the exam has been written by someone who isn't the student.
+
+Okay. One more. And it's a harder one.
+
+Character.AI. The chatbot company. Once valued at more than a billion dollars. It's in bankruptcy now. And according to TechCrunch, it's trying to sell data from twenty-one million accounts. Conversations. Location data. Internal risk scores.
+
+The only disclosed bidder offered ten million dollars. TechCrunch reports it was set up in Delaware one day before the company picked its bid. It gets a three-hundred-fifty-thousand-dollar breakup fee if somebody else wins.
+
+And a big group of state attorneys general is objecting. TechCrunch counts forty-two. The argument's simple. Whoever buys the data wouldn't be bound by the privacy promises the company made to its users.
+
+Now, the earlier record's public. In October, New York's attorney general said the platform has more than twenty million monthly users. More than two million accounts registered as minors. And the states asked for a chance for people to see and delete their data before any sale.
+
+So think about what's in that pile. These are chats. People, many of them young, telling a machine what they couldn't tell anyone else. And under bankruptcy law, that can be property. Something with a price. Ten million dollars, at the moment.
+
+If you hold chat logs, and you're a small company, it's worth asking what happens to them if you fail. A promise not to sell isn't the same as a legal wall.
+
+A couple of quick things before I go. In Illinois, a federal judge, Nancy Rosenstengel, caught a lawyer typing into his phone mid-hearing and reading AI answers back to her. She didn't sanction him. But she rewrote her courtroom rules. No AI during oral argument.
+
+Oh, and a small thing on a big number. Yesterday we told you about Nvidia's computer for orbit. TechCrunch did the arithmetic on what it'd cost to fill the sky with them. The chips for one system run about four million dollars. If SpaceX hits Elon Musk's stated goal, a gigawatt of space computing a year by the end of next year, that's roughly forty-five hundred satellites. And roughly nineteen billion dollars a year in chips. Just the chips. That's TechCrunch's math, not a company number. It also reports lenders are nervous, because you can't repossess a chip that's in orbit. Which is, you know. Fair.
+
+And in Texas, SpaceX is asking regulators to treat the fuel cells and gas turbines at its planned data center as separate projects. Together they'd go over the limit for what counts as a major pollution source. Separately, they don't. The fuel cells alone would add up to about four large nuclear reactors of power. We'll see how the state reads that. The company hasn't commented to TechCrunch.
+
+Last thing, and it's a reminder to check back. Salesforce reports after the close tonight. We'll tell you about it tomorrow.
+
+That's Artificial Record. The AI industry, on the record. The full edition, with every source, is at artificialrecord dot com.
