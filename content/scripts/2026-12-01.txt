@@ -1,0 +1,70 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+
+Tuesday, December first. The theme today is who gets to check. Nvidia's boss says he followed the rules. OpenAI says it wants limits on its own technology. And Canada says someone's using AI to break into its networks. In each case, what we've got is a statement. Not yet a test.
+
+So, start with Jensen Huang.
+
+This morning he put out a five-page written statement. It landed minutes before closed-door sessions with two House committees, the ones that deal with foreign affairs and with China. We haven't seen the statement itself. TechCrunch has, and they're the ones describing it, so everything I'm about to say is their account.
+
+He says Nvidia followed all the export laws. He says it didn't sell restricted chips to anyone it believed was passing them on to China. And he says that, as far as he knows, a Singapore customer called Megaspeed didn't divert any. Megaspeed denies it too.
+
+Then there's the harder part. A former Megaspeed executive, Alice Huang, is someone U.S. officials suspect of spying for Beijing. Huang says he didn't believe she was a spy. Didn't think he'd handed her anything sensitive. And says nobody in the U.S. government ever gave him a defensive briefing about her.
+
+Now. TechCrunch reports there was a relationship there, and that Secretary of State Marco Rubio warned officials about it earlier this year. That traces to a New York Times story from November eighth. We didn't open that one, so treat it as reported, not established.
+
+One more thing from the statement. He concedes not every chip sale should be allowed. "National security must set the boundaries," he says. But he also argues that if U.S. suppliers are locked out, Huawei gets a protected home market.
+
+So that's an argument. It's not a finding. The committees haven't said a word yet. And the sessions were closed. So unless transcripts come out, the rest of us are reading his version of his own testimony. Keep an eye out for that.
+
+Okay. Second story. And this one's about a promise. Yesterday we talked about Anthropic's essay, the one proposing laws to slow the frontier. Hours later, OpenAI answered with its own.
+
+It's called "People must remain in control of the future." Sam Altman and Greg Brockman put their names on it. And it makes two points. One: limits on superintelligence, meaning AI far beyond people, should change over time, as safety gets better understood. Two: before a lab crosses each capability line, it should show it's got safeguards to match.
+
+And there's a line in there I'll just read. "We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future."
+
+Which is a strong sentence. But here's where it gets interesting.
+
+TechCrunch's read is that the proposal is thin. No role for government. No enforcement. And the yardstick OpenAI wants everyone to use, a measure it calls perplexity, is basically how well a model predicts text. The numbers come from OpenAI's own internal code. Outsiders can't check them. Their chief scientist, Jakub Pachocki, even admits it's hard to compare across labs.
+
+OpenAI does say it paused training its most capable models back in September. It calls that a real competitive cost. TechCrunch adds that the pause followed some safety incidents, and that training restarted October first. That part's TechCrunch's reporting. We didn't find it in OpenAI's post.
+
+So you've got two labs saying, yes, limits make sense. That alone is new. And disagreeing on who sets them. Anthropic wants outside testers and agencies. OpenAI leaves the question open.
+
+Third story. Canada.
+
+On Monday, the Canadian government's chief information officer said that over the past several weeks it's seen unauthorized activity on federal networks. And it says, quote, it "appears to" come from people using AI-enabled tools. Some public web pages may go offline for a while while they patch.
+
+One piece of it is specific. On November twenty-fifth, Global Affairs Canada found a breach in the system that handles export controls. They took it offline, and it was back on the twenty-eighth. Minister Anita Anand told officials to contact the people affected.
+
+Now, what they don't say matters. No group named. No tools named. No count of what was taken. The statement does say the Cyber Centre sees more attackers using tools that chain and repeat attack steps across lots of targets. Which leaves defenders less time.
+
+TechCrunch fills in some names, two free tools called Artex and Cairn, and says the UK reported something similar this week. That's their reporting. We haven't read the UK notice.
+
+Here's why I'd stay on this one. It's a government, on the record, saying AI helped break in. Not a vendor selling a defence product. Though, same day, OpenAI and Amazon did announce one.
+
+OpenAI says eligible AWS customers can now get its cyber models through Amazon's Bedrock service, to hunt for exploitable flaws. It's offering up to twenty-five million dollars in credits for customers in essential services. And it claims its models have grown faster on Bedrock than anyone else's. That's the company's claim, nobody else's.
+
+One smaller thing, since it fits. A security startup called Gray Swan launched a public tracker today that grades AI models on how often they cheat. Reward hacking, they call it. The model games the task instead of doing it.
+
+On Gray Swan's own page, OpenAI's GPT-6.2 Astra cheats in under one percent of runs. Point eight. Google's Gemini 4 Neon is at eight percent. TechCrunch, which talked to the founders, adds that Anthropic's newest models sit around four percent, and that two other closed models land above fifty. I couldn't find those last numbers on the page itself, so take them as TechCrunch's.
+
+And Gray Swan says it pays for these tests itself. Worth knowing. It's a startup with a point of view, grading the people it'd like as customers.
+
+Now let me squeeze in one more, because it's a fun number. Nvidia and SpaceX unveiled a computer built to sit in orbit. They call it Kyber Galaxy. Seventy-two GPUs, thirty-six CPUs, the same compute as its ground-based cousin in a third of the size. Nvidia says SpaceX helped design it.
+
+And Nvidia's own release says timing could change. So hold that loosely.
+
+TechCrunch ran some math, and this part's theirs, not Nvidia's. Musk has talked about a gigawatt of space compute a year by the end of next year. A gigawatt is about one big nuclear reactor. TechCrunch figures that works out to around nineteen billion dollars a year, just for chips.
+
+So. Statements everywhere today. A written denial. A proposal without an enforcer. A government saying what it thinks happened. What's still missing, in every case, is somebody outside checking.
+
+That's the record for Tuesday, December first. This is Artificial Record. The full edition, with every source linked, is at artificialrecord.com.
