@@ -1,0 +1,71 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Thursday, December third. Today's thread is trust. Who runs the AI, on whose machines, and who has to answer when something goes wrong.
+
+Let's start with the answering part. Because it's going on right now.
+
+Jensen Huang, who runs Nvidia, spent nearly twelve hours on Tuesday behind closed doors with House lawmakers. There's no transcript yet. So what we know comes from TechCrunch's account, and I'll say that every time.
+
+According to TechCrunch, Huang acknowledged, under oath, that some Nvidia chips were diverted to China. Now, in twenty twenty-five, he'd said under oath there was no evidence of any chip diversion. So that's a change. When he was pressed on the old statement, TechCrunch says he pointed to Nvidia's export compliance procedures instead of defending it.
+
+The lawmakers weren't gentle. Brian Mast, who chairs House Foreign Affairs, accused him of willful blindness. John Moolenaar, who chairs the China committee, called him naive. Those are their words, as reported.
+
+There's a stranger thread, too. Congressman Ro Khanna said Huang admitted that Vice President JD Vance pressed Nvidia's board to bring him back after a brief ouster. That's Khanna's account, relayed by TechCrunch. Al Jazeera reported in November that Huang had resigned. So even his job title has been a moving target this month. And Nvidia's general counsel was due in front of the same committees on Wednesday. We haven't seen Nvidia's own response.
+
+And there's a number floating around. A customer called Megaspeed. Reuters reported it signed thirteen point three billion dollars in contracts for Nvidia hardware that falls under China export controls. We haven't seen Reuters' own piece. TechCrunch relays it. Huang, it says, didn't give Congress figures.
+
+So. Today he's scheduled to testify in public, before the Senate Banking Committee. That's the first time anyone can put his words next to the House account. Worth watching.
+
+Okay. Different kind of trust now. Do you let an AI company's software into your sales operation?
+
+Salesforce reported its quarter after the market closed on Wednesday. Revenue, eleven point six billion dollars. Up thirteen percent. But about four hundred seventy million of that came from Informatica, a company Salesforce bought. So not all of it is, you know, organic.
+
+And the guidance for the next quarter is eight to ten percent growth. Slower than the thirteen it just posted. Cash from operations fell twenty-nine percent. And it lowered its profit-margin outlook, with no reason given in the release. One bright spot, if you like buybacks. It finished a twenty-five billion dollar share repurchase. That retired about a seventh of its shares. Which is a lot of paper.
+
+Same day, OpenAI announced a bigger partnership with Salesforce. Salesforce's own staff get ChatGPT Enterprise and Codex. And there's a plugin, still in beta, that lets a sales team review a pipeline, draft a quote, even do it by voice, from inside ChatGPT.
+
+OpenAI says admins control what the plugin can do, and that people approve record changes on screen. That's their description. It's worth asking who keeps the record of what the agent touched. Because there are now two systems involved, and each one has its own approvals.
+
+Alright, a story about someone getting attacked. And, apparently, winning.
+
+Perplexity, the AI search company, published a long write-up of an attack from late October into early November. The attacker used an AI agent. A tool called Cairn, which is open source. And the goal was credentials. Think of it as a very patient burglar who never sleeps. Specifically, access to frontier models through Amazon's Bedrock service.
+
+Here's what's interesting. The scale. Perplexity says the peak was about forty-eight thousand requests in thirteen minutes. That's roughly what a busy website sees, not what a person sitting at a keyboard does. The attacker rotated through more than forty throwaway accounts. And about two hundred ninety proxy addresses.
+
+Perplexity says it blocked all of it. Nothing internal reached. No customer data. And remember, that's Perplexity grading its own homework. Nobody's checked it.
+
+Here's the part I can't stop thinking about, though. In one victim's records, the agent gave itself two hundred seventy-six tasks. Over about nineteen and a half hours. Up to fourteen at once. Nobody typed those. It made its own to-do list, and worked through it.
+
+But then it found the attacker's server sitting open on the internet. And on it, evidence of two other companies that did get hit. At one, the attacker used a live password that had been left in old, deleted code. At the other, a demo system had been left exposed.
+
+So the lesson's pretty plain. The thing that stopped the attack was basic stuff. Checking where web requests actually go. Blocking internal addresses. The things that failed elsewhere were leftovers. Old secrets. A forgotten demo.
+
+One more on trust, and this one's about location. Amazon and Anthropic said Claude can now run inside a customer's own data center. First time.
+
+Amazon installs and runs the hardware. The customer provides the building and the power. And Amazon says its new Nitro chips keep the customer's data out of reach of both Amazon's operators and Anthropic. That's Amazon's claim. Nobody outside has tested it.
+
+Why does it matter? Think banks. Energy companies. Governments. The ones that can't put their data on a shared cloud. Until now, that meant using open models they could run themselves. Now they can have a closed one too.
+
+The named customers, a Turkish bank, a Brazilian law-tech company, Petrobras, are described as looking at it. Not live. And no pricing came out, and no dates for when it's available. It's also in preview for the managed agents piece, which means early. So ask for that before you plan around it.
+
+Finally, the money. Because it doesn't wait for the trust questions.
+
+Jeff Dean, formerly Google's chief scientist, left in August. This week his new company, Discovery Loop, announced a one-point-two billion dollar seed round. A seed round. That's usually the small first cheque.
+
+Forty-three employees. No product named. No valuation disclosed. Investors include Alphabet, and more than two hundred individuals, Geoffrey Hinton among them. The company says it's at least ten times as productive per person as what it's seen elsewhere. That's their claim, and they gave no method.
+
+So what are investors buying? A track record. And a bet that AI can run research experiments on its own. We'll see.
+
+Two quick ones before I go. Senator Bernie Sanders called AI a national emergency on the Senate floor, and said he wants legislation that pauses advanced AI and bans superintelligence. There's no bill yet. And in Europe, a ban on AI nudification tools started to apply on Wednesday, with fines up to thirty-five million euros, or seven percent of a company's worldwide revenue.
+
+Both worth a watch, because neither is settled. The Sanders idea is a speech so far. The European rule is already law.
+
+That's the day. This was Artificial Record. The full edition, with every source linked, is at artificialrecord.com.
