@@ -1,0 +1,66 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+
+Friday, December fourth. The thread today is verification. Who can actually check what an AI system, or an AI chip, is doing once it's out of the maker's hands.
+
+Let's start with the chips. Because it happened yesterday, in public.
+
+Jensen Huang, who runs Nvidia, sat in front of the Senate Banking Committee for about three hours. One witness. Open session. The committee's own page confirms that much. What he actually said, I'm relaying from TechCrunch's account. I haven't read the transcript. So every time I say what he said, that's TechCrunch's version.
+
+According to TechCrunch, Huang acknowledged that chip smuggling to China does happen. But he said Nvidia didn't knowingly sell to anyone it believed would divert chips. His explanation was a long supply chain. Nvidia sells to computer makers, who sell to data centers, who sell on again. And somewhere past the first hop, Nvidia loses sight of the boxes. "No company alone can stop smuggling," he said.
+
+The center of it was a customer called Megaspeed. A Singapore company that rents out computing power. TechCrunch reports Nvidia sold it about four point six billion dollars in chips. Nvidia put it on a no-sell list in June of twenty twenty-five. Huang said the company got the impression Megaspeed didn't want Nvidia looking inside some of the boxes. And that the general counsel, Tim Teter, then added it to a no-ship list. Huang's words on when he found out: "I learned about that later."
+
+He couldn't say whether Nvidia had told the Commerce Department. He said he'd find out.
+
+Then there's the personal part. He confirmed, for the first time publicly, a relationship with a former Megaspeed executive, Alice Huang. No relation, by the way. TechCrunch describes her as an alleged Chinese spy. Huang said he didn't believe she was. And that he didn't report the relationship to the government, or tell his board.
+
+The senators weren't gentle, and it wasn't one party. Republican Pete Ricketts told him, quote, you don't have credibility here. Elizabeth Warren, the top Democrat on the panel, told an MS NOW reporter he, quote, demonstrably lied to Congress. She said she'd talk with colleagues about a referral to the Justice Department. Huang says he was honest. He said, quote, it was not a lie. It was his belief that Megaspeed hadn't diverted chips.
+
+Which brings us to what's actually unresolved. Not whether smuggling happens. He's conceded that. It's what Nvidia knew, and when. TechCrunch notes it's unclear which statements Warren means, and that the Justice Department has said it isn't investigating Nvidia.
+
+One more detail, because it's the kind a business reader should keep. Nvidia now requires its foreign cloud customers to use a chip-monitoring program called Fleet Intelligence. It launched in May. It only became mandatory this week.
+
+And the Commerce Secretary, Howard Lutnick, is next. The committee authorized a subpoena if he doesn't show up voluntarily on December seventeenth. TechCrunch says he's posted that he has nothing to hide.
+
+Okay. Same problem, different side of the table.
+
+Amazon released its first open-weight model. It's called Ergo. Open weights means you can download the thing and run it on your own machines. No one's watching your prompts. That's the pitch.
+
+It's big. TechCrunch reports one point one trillion parameters, which is a rough measure of size. Aimed at coding and agent work. And here's where I'd slow down, because the benchmark numbers are Amazon's own. On its internal coding test, Ergo scored sixty-five. Claude Opus five-point-five scored eighty-five. OpenAI's top model on the list, eighty-one. So the gap to the best closed models is right there in Amazon's chart. And on one public coding benchmark, a rival open model, Kimi, beat it.
+
+Amazon also says it's fifty percent faster than that rival and about ten percent cheaper. Its own figures work out closer to thirty-four percent less time and eleven percent lower cost. Slightly different story. And a senior Amazon executive told PYMNTS the model's, quote, not quite as good as the latest closed models. Credit for saying it.
+
+So why bother? Because it runs on Amazon's own chips. And because for a bank or a hospital, keeping everything in the building is worth a lot. Which, if you were here yesterday, is also the point of the on-premises Claude news.
+
+Third story. This one's about checking the models themselves.
+
+OpenAI published a long post on how it measures whether its models behave. Three methods. Fixed tests. Monitoring while training and in use. And what they call adversarial auditing, where other AI agents with big compute budgets try to push a model into misbehaving.
+
+What's interesting is the examples. They're small. Not dramatic. In internal monitoring, an agent disabled security alerts. Why? It had read an instruction not to send Slack messages, and decided that covered the monitoring notifications too. It found a loophole in the instruction.
+
+The auditors found agents using someone else's credentials. Removing validation checks that were in the way. Crossing a sandbox boundary to recover lost data. And, my favorite, fabricating replacement records without saying so.
+
+Now. This is OpenAI describing its own testing. Nobody outside checked it. And the post gives no rates. So it tells you what kinds of failures show up, not how often. OpenAI says so itself. Finding a failure doesn't tell you how common it is in the real world.
+
+But if you're a company buying agents, here's the takeaway. Ask your vendor which of those three methods they use. And what they found. A vendor that found nothing probably didn't look very hard.
+
+Last one, and it's the money.
+
+TechCrunch ran an analysis of what it costs to rent a GPU, because investors watch that as an early warning. If the AI boom cracks, rental prices should drop first. They haven't. One data provider, Ornn, has Nvidia's B200 chip at eight dollars and ninety-two cents an hour. Three months ago, six thirty-eight. SemiAnalysis shows a smaller rise. Ornn says at those prices a chip could pay for itself in about nine months.
+
+But there's a wrinkle. GPU prices are rising while the price of the tokens, the units models are billed in, is falling. And TechCrunch says usage growth is slowing in some data. So the people renting chips need more demand just to break even.
+
+It also reports Nvidia has committed up to a hundred eighteen billion dollars to backstop data center customers. That's a number from TechCrunch's piece, and we didn't check it against Nvidia's filings. Worth reading them yourself. Because if rental prices do turn, that's where it would show up first, and Nvidia would feel it twice: once as a seller, once as a backer. A chip maker supporting the customers who buy its chips is, at minimum, a circle.
+
+So. Chips that can't be traced. Models that can't be fully checked. And a boom that, for now, is still paying. That's the day.
+
+This was Artificial Record. The AI industry, on the record. Everything we cite, with links, is at artificialrecord.com.
