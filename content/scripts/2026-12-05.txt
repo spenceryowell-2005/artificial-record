@@ -1,0 +1,76 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+
+Saturday, December fifth. Today's thread is trust. Who gets believed, and on what evidence.
+
+Start with Nvidia. Yesterday afternoon the company filed a short notice with the Securities and Exchange Commission. It's the form you file when you can't get your quarterly report in on time. Boring on its face. Except for what's inside it.
+
+Nvidia says it found what accountants call material weaknesses in its internal controls. Four of them. And the first one is — well, I'll read you the wording. Senior management, quote, "failed to set an appropriate tone at the top." Close quote.
+
+That's the company writing about itself. In a filing.
+
+Here's what it means in plain terms. Nvidia says senior managers didn't report certain personal relationships, which company policy requires. So the people who prepare the accounts, and the committee that decides what gets disclosed, didn't hear about them in time. And reports to an internal hotline, involving a former executive, weren't passed up the chain.
+
+Now, a couple of things to keep straight. Nvidia says none of this caused an error in past results. It says it could, going forward. And it says investors should no longer rely on its earlier conclusion that its controls were effective. Same for the auditor's report on those controls.
+
+And there are two investigations. Independent board members started one on November eighth, with outside lawyers. It covers whether Jensen Huang's relationship with a former executive at Megaspeed, a customer, broke the law or company policy. And whether export rules were broken. Nvidia is also looking again at some shipments in Taiwan.
+
+This lands one day after Huang spent about three hours in front of the Senate Banking Committee. We covered that yesterday.
+
+So. The report that was late is due next week. TechCrunch says Wednesday. That's the date to watch.
+
+Okay. Second story, and it's a different flavor of the same question.
+
+OpenAI said last month it was letting outside researchers work inside the company to check its models. Four groups. One of them, Apollo Research, was going to send six people for four months. The question they're after is a big one. Does a model quietly work against the people who built it, and would anyone notice?
+
+Yesterday TechCrunch reported a public fight. Apollo's head of research said OpenAI read the scope of the assessment narrowly. Just part of one model's training. OpenAI's head of research, Mark Chen, said no. That's a mischaracterization. He says evaluators got the biggest training run OpenAI has done, plus transcripts, monitors, and staff, and that Apollo can ask for more.
+
+Now, I haven't seen those posts myself. That's TechCrunch's account.
+
+But here's the thing you can check. Both companies published their terms. And Apollo's own post says access for three of its four questions hadn't been agreed yet. It also says OpenAI can hold things back, as long as it says so and explains why. It can ask to blur confidential details in the final report. It can't touch the verdict. Apollo calls the whole thing a first step.
+
+So both sides agree it's partial. The argument is whether it's the partial they signed up for.
+
+If you're a company that leans on a vendor's safety claims, that's the useful bit. Ask what the checker could see. Ask what could be held back. Ask who edits the report.
+
+Alright. Money.
+
+Now, OpenAI shows up in the money story too, and I want to be careful with this one.
+
+TechCrunch reports, citing the Wall Street Journal's sources, that OpenAI's annualized revenue is about fifty billion dollars. Annualized just means take a recent stretch and multiply it out to a year. And the reporting says that's roughly where it was two months ago. Flat. I couldn't open the Journal's article, so that's a report of a report. OpenAI didn't comment.
+
+There's a counterweight, and it's OpenAI's own. Its economists published a study of business customers. Between April and late November, requests to its most capable models, per active user, went up three and a half times. Overall requests per user went up one point four. So people are leaning harder on the expensive models. That's OpenAI analyzing OpenAI's customers, so weigh it that way.
+
+And the chief financial officer, Sarah Friar, said advertising hit a three billion dollar annual pace on Cyber Monday. One day, stretched across a year. Peak shopping day. She herself said it'd take time to settle.
+
+So you've got a company with money coming in, and a question about how fast. And a fundraising that, per the same reporting, has shrunk from thirty billion dollars sought to about twenty. Reuters is the source on that one, and I haven't read it either.
+
+Hold all of that loosely. It's secondhand.
+
+Cognition, the company that makes the Devin coding agent, announced more than three billion dollars at a seventy-eight billion dollar valuation. Founders Fund, General Catalyst, Lightspeed, Khosla, Avenir. That's from Cognition's own post. The earlier round we can see, in September, was forty-eight billion. Though that figure comes from secondary reports, so hold it loosely.
+
+Same week, Baseten, which runs other people's models for them, raised three billion at thirty. That's Crunchbase's number.
+
+And TSMC. At a groundbreaking in Arizona, it said it's adding another hundred billion dollars. CNBC says the total there is now two hundred sixty-five billion. Started at twelve. The chief executive joked that every time he meets supporters, he has to add a hundred billion.
+
+Apple's Tim Cook said Apple will be the first customer for the new factory. And Commerce Secretary Howard Lutnick said less than two percent of the most advanced chips used in America get made there. Goal is fifty. So that's the gap. Two to fifty.
+
+One more, quickly, because it's a court.
+
+A federal appeals court in New York has revived a copyright lawsuit against OpenAI. Two news sites, Raw Story and AlterNet, say OpenAI stripped the authors' names off their articles before using them to train its models. A lower court threw it out. Bloomberg Law says a split panel of the Second Circuit has now brought it back.
+
+I only got part of that article. I haven't read the opinion. So what I can tell you is the headline. The case lives. The court found the claim plausible enough to go on. Not that OpenAI lost. That it has to keep defending.
+
+Last thing. Nine companies, including Google, Microsoft, Amazon, Apple, Meta, Anthropic, and OpenAI, signed a joint statement this week backing the move to encryption that quantum computers can't break. It sets no deadlines. It's a statement. But it's an unusual list of names to see on one page.
+
+So that's the day. Nvidia's own filing says its checks failed. OpenAI and its outside checker disagree about what the checking covers. And meanwhile the money, billions of it, keeps going in.
+
+That's Artificial Record. The AI industry, on the record. Everything we cited today, with links, is at artificialrecord.com.
