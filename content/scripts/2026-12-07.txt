@@ -1,0 +1,71 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Morning. It's Monday, December seventh, and today's thread is simple. A lot of big claims are out there. And almost every one of them is still just one side's version of events.
+
+So let's start with the one that has a hard edge to it. Tesla and SpaceX are not merging.
+
+Tesla said so this morning, in a filing with the Securities and Exchange Commission. It's a short one. The two companies had each set up a special committee back in October, to look at combining. And the filing says they couldn't agree on terms. Including, quote, valuation. That's the word they used. Valuation.
+
+And that's about all it says. No numbers. No dollar figure on either side. It doesn't say whether talks might start up again. It just says the committee's been dissolved, and the advisors have been let go.
+
+Now, the background here is worth a minute. SpaceX bought xAI back in February. That's the AI lab behind Grok. Then SpaceX went public in June. So if these two had merged, you'd have cars, rockets, satellites and a major AI lab, all under one roof. Trillions of dollars, TechCrunch says.
+
+Instead, nothing. Two companies, still separate, and a gap between them that neither side would close. TechCrunch also relays a Wall Street Journal report that a deal might've forced Tesla to sell its China business, because of SpaceX's defense contracts. That's the Journal's reporting. We haven't read it ourselves. And TechCrunch says Tesla shares were expected to open down about nine percent. Expected. We didn't check.
+
+So, what's the takeaway? Mostly that the filing is the only solid thing here. Everything else is somebody's reading of it. And if you work with either company, or build on anything xAI makes, the practical answer is: two separate companies, same as last week. Nothing in the filing changes who owns what.
+
+Okay. Second story. Take a breath, because this one's about scoreboards. And this one's about how we measure these systems.
+
+There's a competition called ARC Prize. It's a nonprofit. It runs puzzle tests that are meant to be easy for people and hard for AI. And on Friday, it posted this year's results.
+
+On the older test, a team led by someone named Yi-Chia Chen scored ninety-one point two five percent. On a hidden set of puzzles. And that was under limits on how much computing power you could use. That won the grand prize. Two hundred seventy-five thousand dollars.
+
+Second place was close. Ninety percent. Four teams cleared eighty-five.
+
+But here's the part I found interesting. There's a newer test. Harder. An AI agent has to work out the rules of a game it's never seen. And the grand prize for that one, seven hundred thousand dollars, went unclaimed. Best competition score was seventy-two and a half percent.
+
+Meanwhile, the organizers also tested the big lab models. Outside the competition. And they report that OpenAI's newest model scored a hundred percent on that harder test. Up from fifty-six.
+
+Hundred percent. Which sounds like the end of the road. It isn't.
+
+But. And this is the bit that matters. It got there with a wrapper. A piece of software around the model that carries its reasoning from one move to the next. The model didn't change. The scaffolding did. Anthropic's Claude Opus Five, by the same post, scored thirty percent.
+
+So you've got a perfect score and a thirty, and they're not really measuring the same thing. Different compute. Different setup. The organizers themselves say every version of this test fell once models got the skill it was aimed at. A fourth version's planned for early next year.
+
+If a vendor ever quotes you a benchmark, ask what was wrapped around the model. That's the whole lesson. A score is a number, yes. But it's also a story about how the test was run. And the story is usually where the interesting part is.
+
+Third story. This one's heavier.
+
+OpenAI went to a federal court today and asked a judge to throw out lawsuits over a school shooting in Canada. Tumbler Ridge. Eight people were killed in February.
+
+The plaintiffs are victims and families. They say OpenAI banned the shooter's account in June of last year, after she described gun violence. Staff talked about telling police. They didn't. And the families say later updates made it easier to get violent content.
+
+OpenAI's answer, according to TechCrunch, is that it had no legal duty to warn anyone. It says there's no special duty like a therapist has. And it says ChatGPT turned down her requests more than eighteen hundred times, and pointed her to professional help more than five hundred. Those are OpenAI's numbers. We haven't read the motion.
+
+Now. There's a second piece. The week before, the judge, Jacqueline Corley, refused to keep the shooter's ChatGPT conversations sealed. OpenAI had argued privacy, an open police investigation, and a federal law about stored messages. The judge didn't buy it. Canadian police hadn't asked for sealing, she said. And OpenAI hadn't shown that law even covers ChatGPT. Some parts stay blacked out. Tactical advice, living people.
+
+That ruling's on the public docket. We couldn't read the PDF itself, so for the details, we're relying on TechCrunch.
+
+Here's why it matters, and I don't say that lightly. The question in front of the court is whether a chatbot maker has to warn anyone when it sees warning signs. I'd read the motion itself when it's posted, rather than anyone's summary, ours included. Whatever the answer is, every company running a chatbot for the public is going to live with it. What they monitor. What they keep. When staff pick up the phone.
+
+And the logs are going public. So the claims will get checked against the actual text.
+
+One more. Short.
+
+The Attorney General, Todd Blanche, went on the Sunday shows and said the Justice Department has, quote, no evidence that Nvidia is violating our criminal laws. He said that on NBC. He said he'd formed that view watching Jensen Huang's testimony, and that he'd told the president the same.
+
+But he also said there are multiple open investigations into how buyers get Nvidia servers into China. Falsified paperwork, he said. Fake photographs. And he didn't rule out talking to Huang.
+
+So that's a statement about evidence today. Not a closed case. Think of it as the department telling you what's in the file right now, not what might land in it next month. And Nvidia's own board is still running its own investigation. The company's overdue quarterly report is reportedly due Wednesday, December ninth. We haven't seen it.
+
+So, that's the day. A filing, a scoreboard, a courtroom, and a Sunday interview. Four claims, and a lot of people with a stake in how you read them. Each one worth holding at arm's length until someone else checks.
+
+This has been Artificial Record. The AI industry, on the record. The full edition, with every source linked, is at artificialrecord dot com.
