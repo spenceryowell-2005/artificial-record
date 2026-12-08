@@ -1,0 +1,75 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Morning. It's Tuesday, December eighth, and today's thread is who gets to check whom. Four stories, and in each one, somebody's making a claim that somebody else can't yet verify.
+
+So. Start with the strangest one.
+
+Anthropic and OpenAI put out a joint statement on Saturday. And it says, in plain terms, that researchers at both companies, working separately, while testing models they haven't released, found weaknesses in some of the cryptography that protects the internet. Cryptography. The math that keeps your bank login private.
+
+Now, they're careful here. They say the weaknesses are in the underlying math. They've always been there. They say it doesn't touch the new post-quantum standards, the ones built to survive quantum computers. And they say it's not an immediate threat to the public.
+
+But notice what's missing. No algorithm named. No product named. No number. They say they told the U.S. government first, and they say they're not publishing their methods. So all of this is the companies' own account. You can't size it from the outside.
+
+What they do commit to is a date. Both are moving their own systems to post-quantum encryption by the first half of next year. They say that used to be several years away. And that's the part worth borrowing. If you run anything that has to stay secret for ten years, ask your vendors for a date. The labs just gave themselves one.
+
+Okay. Second story.
+
+The New York Times sued SpaceXAI on Monday night. That's Elon Musk's company, the one behind Grok. The claim is that Grok was trained on Times journalism without permission.
+
+Here's the line from the complaint, as TechCrunch quotes it. The Times says a chatbot's ability to deliver news-like services "depends on copying original journalism created by humans." And then, "Ultimately, everyone will suffer."
+
+Now, I should be straight about what we've got. We haven't seen the complaint. TechCrunch doesn't say which court, or what damages. And the company hadn't responded yet. So this is the Times' side, and only that.
+
+But it's the fourth suit like this from the Times. OpenAI, Microsoft, Perplexity, now this. And the argument's shifted a little. It's less about whether training is legal in itself. It's more about substitution. If the chatbot answers the news question, who needs the newspaper?
+
+Courts haven't settled that. One judge found Anthropic's training on books was fair use. And Anthropic still paid one point five billion dollars to settle, because some of the books were pirated. So, mixed signals. Which is how these things go.
+
+Third story. And it's connected to a name you've heard a lot this week.
+
+Federal prosecutors in New York unsealed an indictment, according to TechCrunch. Three men. Charged with violating export control law, and with conspiring to smuggle goods and defraud the United States. And the allegation is big. About two and a half billion dollars of server equipment, including systems with Nvidia's B200 and H200 chips, bought to be resold to a company called Megaspeed, for use in China.
+
+Two and a half billion. That's roughly the cost of building a very large hospital. In servers.
+
+Now, these are allegations. The men are presumed innocent. And TechCrunch says the indictment doesn't charge anyone at Nvidia, or at Megaspeed. We haven't opened the indictment ourselves. So that's TechCrunch relaying the Justice Department.
+
+But here's the interesting bit. A second TechCrunch piece makes a point about how this keeps coming to light. It says senior Nvidia people first learned of problems at Megaspeed from a New York Times story in October of last year. And that when House lawmakers asked Nvidia's general counsel why so much was coming from newspapers, he said the scrutiny was a good thing.
+
+Which, fine. But it does raise the question. If reporters keep finding it first, what's the checking system for?
+
+And Nvidia's own board is looking at this too. It opened an investigation on November eighth, into the chief executive's relationship with a former Megaspeed executive. That's per Bloomberg Tax. No findings yet. Nvidia's quarterly report is late because of it. Reports put the extended deadline around tomorrow.
+
+Last one. A policy story.
+
+Senator Elissa Slotkin, a Michigan Democrat, put out an AI plan on Monday. And the headline in it is a pause. An immediate pause on developing the most capable models. Plus a pause on data center construction until states set their own guardrails. Plus cutting off sales of the highest-end chips to China.
+
+She'd also create a joint committee in Congress, with real legislative power, modeled on the old one for atomic energy. And an AI bill of rights.
+
+Her line is, "We must give the AI companies time to create the safeguards and controls necessary." That's from her office's own release.
+
+Now, one caution. Another outlet said she also wants a tax on AI companies. The release we read doesn't say that. So we're leaving it out.
+
+And keep the scale in mind. It's a plan from one senator. Not a bill. No number, no vote. But a sitting senator asking to pause the development itself, not just the rules for releasing it? That's a different kind of sentence than we heard a year ago.
+
+Quick one before I go. Britain's AI Security Institute published two years of research on how well chatbots can persuade people. In one study of forty-two thousand adults, a ten-minute chat moved opinions by nine points on a hundred-point scale. And a third or more of that was still there a month later.
+
+But when the models were held to human typing speed and message length, their edge over coached debaters disappeared. And the institute says plainly this is lab work, mostly paid participants. It shows what the tools can do, not how often it happens.
+
+One more, because it's quietly useful.
+
+Google DeepMind has an open project on GitHub called Formal Papers. It's a big archive of math and computer science papers, rewritten in a language called Lean, where a computer checks every single step of the proof. And the rewriting was done by AI systems, on their own.
+
+Now. Here's what I like. DeepMind is upfront about it. They say they expect mistakes. They say the checker can't catch a definition that was stated wrong. And they say treat all of it as experimental. How many papers are in there? The page doesn't say. Secondary coverage gives numbers from twenty-five thousand to nearly twenty-eight thousand, and they disagree. So we won't pick one.
+
+That's a good habit, honestly. Saying what the checker can't check.
+
+So there's today. Claims, and the people lining up to check them. Some will hold. Some won't.
+
+That's Artificial Record. The AI industry, on the record. Everything we've mentioned, with links to the original sources, is at artificialrecord.com. See you tomorrow.
