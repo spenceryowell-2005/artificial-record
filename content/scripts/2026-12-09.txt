@@ -1,0 +1,71 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Today the AI industry started writing its own rules. Or at least, asking somebody else to. It's Wednesday, December ninth.
+
+The biggest voice in that is Microsoft. Yesterday its president, Brad Smith, published a five-point plan. And the headline ask is this: before the most powerful AI models get released, the government tests them. And the government gets the legal power to say, not yet.
+
+Now, that's a proposal. It's not a bill. Nobody in Congress has signed on that we've seen. But Smith put a date on it. He wants bipartisan safety legislation in the first half of next year.
+
+So what's in it? Five things. First, governments, not just companies, decide which capabilities are off limits. He names two. AI built to break encryption. And what's called recursive self-improvement. That's a model that helps build a better version of itself, with no real human oversight.
+
+Second, the testing I mentioned. Though he'd leave out smaller models, and open-weight ones, the kind where the trained model is published for anyone to download.
+
+Third, and this one's interesting. Cloud companies would have to check who's using their computing power. Same idea as the know-your-customer rules at banks. Which, if you think about it, is the part that lands on Microsoft's own business.
+
+Fourth and fifth are about patching faster, and getting countries to agree on common standards. He points to the treaty that set up international aviation, back in 1944.
+
+Now. A couple of things to keep straight. Microsoft's CEO, Satya Nadella, said much the same on social media. That's as TechCrunch reported it. And TechCrunch's own take is that this only means something if Microsoft backs a bill with real enforcement. Fair point. Plans are cheap. Statutes aren't.
+
+So that's the policy side. Here's the technical side, and it connects.
+
+OpenAI published a post yesterday about a security flaw. A serious one, in Windows software. Specifically a piece of .NET that's shared by Microsoft Exchange and SharePoint. Which is, well, a lot of corporate email and document systems.
+
+Here's the story, in OpenAI's telling. A researcher at a firm called Searchlight Cyber used OpenAI's coding agent, Codex, plus its security models, to find the flaw. On OpenAI's test Exchange server, an attacker with no account could run code remotely. On SharePoint, the attacker needed an account that could edit pages. They told Microsoft. They told the U.S. cybersecurity agency. And while Microsoft built a patch, OpenAI says it used Codex to design temporary protections, so companies had something to hold onto.
+
+Everything I just said is OpenAI's account. I haven't seen Microsoft's own advisory, and the post doesn't say how many flaws they've found overall, or how long this one took.
+
+But look at what they say matters. Not how many bugs the AI finds. How fast a fix gets to the user. And they expect attackers to get the same tools. So the window shrinks.
+
+If you run Exchange or SharePoint, the dull advice is the right advice. Go read Microsoft's guidance. Patch.
+
+And that brings us to the story under both of these. Encryption.
+
+Last week Anthropic and OpenAI put out a joint statement. Their researchers, separately, had found weaknesses in some of the cryptography that protects the internet. They didn't say what. They said it wasn't an immediate threat.
+
+Since then, there's been reporting. The New York Times, and Reuters, say the National Security Agency asked the labs to pause related research. Reuters says Google too. Axios says the labs' encryption math moved faster than they expected, but that nobody has broken encryption.
+
+Now, I want to be careful here. I couldn't open those stories myself. I've seen summaries. And as far as I can tell, none of the labs has confirmed a pause. So treat it as reported, not established.
+
+What is on the record? The NSA did say publicly, on December second, that everyone should move to what's called post-quantum encryption. That's encryption built to survive future quantum computers. It said there was an undisclosed weakness in some algorithm, and wouldn't say which. A British cybersecurity official confirmed an issue, and said no imminent threat.
+
+So you've got three layers. What the labs say they found. What the government said in public. And what reporters say the government asked for in private. Only the first two are on the record. Which is a strange place to be, when the subject is secrets.
+
+One more, and it's a dry one. But it matters.
+
+Nvidia was due to file its quarterly report. It didn't. It filed a notice instead, on December fourth, saying it needed extra days. The notice, as a tech outlet called The Next Web describes it, says Nvidia found what accountants call material weaknesses in its internal controls. Which means: a flaw serious enough that a big error could slip through unnoticed.
+
+The specifics are about people. Senior managers didn't disclose relationships that could be conflicts of interest. Information about them didn't reach the finance team. And reports about a former executive went into a company hotline, and didn't get to the right people.
+
+Nvidia says it found no actual misstatement, and it didn't change its November results. But it said investors shouldn't rely on its earlier conclusion that its controls were fine.
+
+Behind all this is a board investigation, opened in November, into the chief executive's relationship with a former executive of a customer called Megaspeed. The company suspected of sending chips to China. Nobody's been accused of wrongdoing in the board matter. And as of the last SEC listing I could read, the actual report still hadn't appeared. It's the first late quarterly report from Nvidia since two thousand six.
+
+The shares fell nearly eight percent on that Friday. But I'd say the real story is slower. When your chips are at the center of export enforcement, people start asking for paperwork. Who sold what, to whom.
+
+Okay. Last thing, quickly, because the money kept moving.
+
+Exa, which builds search for AI agents, announced five hundred million dollars at a seven billion dollar valuation. That's up from two point two billion about seven months ago. Its backers say it's passed a hundred million dollars in yearly revenue. That's their claim, not an audited figure.
+
+And a startup called Mecka, which sells video of people doing physical tasks to teach robots, raised a hundred and twenty-six million. Two months after its last round. It says it's at a hundred million dollars in annualized revenue. Again, its own number.
+
+So here's the thread. The industry's biggest cloud company wants rules. Its biggest labs are finding flaws faster than anyone can patch them. And the government, if the reporting's right, is leaning on them quietly. Meanwhile investors are putting in half a billion dollars at a time.
+
+That's the Artificial Record for Wednesday. The AI industry, on the record. More at artificialrecord dot com.
