@@ -1,0 +1,71 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Everything in AI right now runs on one question. Who pays for the buildout? Hello, it's Thursday, December tenth.
+
+Let's start with the number that makes the question urgent. Nvidia finally filed its quarterly report yesterday. It was late. We'll get to why.
+
+First, the figures. Revenue for the quarter ended October twenty-fifth: a hundred and fifteen point eight billion dollars. That's roughly double the same quarter last year. Net income, sixty-five billion. Those are Nvidia's numbers, from its own filing. And they say demand for AI chips is, well. Still enormous.
+
+But here's the catch. The same filing says the company has material weaknesses in its internal controls over financial reporting. That's accounting language for, a significant mistake could slip through without anyone catching it. Nvidia says it hasn't restated past results. It says it might have to.
+
+And it's not just that. The filing mentions a board investigation into the CEO, Jensen Huang, and his relationships. A review of some shipments to Taiwan, to make sure they followed export rules. And a shareholder lawsuit. Now, a lawsuit is an allegation. It's not a finding. Worth keeping straight.
+
+TechCrunch, reading the filing, says the list of risk warnings went from three to eleven. And one of them is about Nvidia's partners. The newer data center companies it sells to. TechCrunch reports the filing says some have had delays raising money.
+
+Which brings us to the second story.
+
+A company called Nscale is building a data center campus in West Virginia. It's called Monarch. About a third of its first phase was meant to serve Anthropic. That first phase is one point three eight gigawatts. Picture one large nuclear reactor, and then a bit more. Anthropic has said it would spend up to forty-five billion dollars on Nvidia chips there. That's according to TechCrunch.
+
+Well. Nscale is pausing construction. Local outlet West Virginia MetroNews had it first. The company calls it a managed ramp-down. It says it's still working on financing, and hopes to close it early next year. But the pause was supposed to be for the holidays. It now looks like it'll stretch into twenty twenty-seven.
+
+I'd just say this. I haven't seen Nscale's own statement. I'm going on what TechCrunch quotes. But put it next to the Nvidia filing and you can see the shape of it. Big promises, tight money.
+
+Also yesterday, Huang told a House committee, behind closed doors, that Nvidia will change how it sells. TechCrunch reports it'll sell whole systems to cloud companies, keep ownership, and make them disclose who the end users are. His line, as reported, was, a cloud provider can't resell systems it doesn't own. That's TechCrunch's account. We haven't seen his statement.
+
+And one correction. Yesterday's edition said Nvidia hadn't filed yet. It had. We got that wrong, and we're withdrawing it.
+
+Okay. Story three. The politics.
+
+Senator Josh Hawley, a Republican from Missouri, introduced a bill yesterday. It'd freeze construction of AI data centers, and upgrades to existing ones, for one year. Unless a facility meets five conditions.
+
+Here they are, quickly. It has to cover its own utility costs, so your power bill doesn't go up. Land taken by eminent domain gets paid at a hundred and fifty percent of market value. Locals get hearings. The company discloses every tax break. And no nondisclosure agreements that keep residents in the dark.
+
+His office says he's the first Republican senator to call for this. The release lists no cosponsors. So this is a proposal. One senator. A long road.
+
+But think about the timing. Monday, Microsoft asks for rules on the most powerful models. Wednesday, a Republican wants a pause on the buildings that run them. Different worries. Same direction.
+
+Last one. And it's the one that lands on the same day.
+
+OpenAI published how much electricity and water a ChatGPT query uses. And this is OpenAI's own measurement. Not audited. It's from July, from about a quarter of its capacity.
+
+So. The typical query, the median one, used point three three watt-hours. That's about what a microwave uses in a second or so, if you want a picture. OpenAI's own comparison is that a minute of microwave equals about fifty-one typical queries. The water, directly at the data center, is almost nothing. Two thousandths of a milliliter. Counting the water used to make the electricity, that's closer to nine-tenths of a milliliter. That part is U.S. only.
+
+But the average is much higher than the median. Two point nine watt-hours. OpenAI says that's because a small number of long, heavy jobs pull the average up. Which is worth sitting with. The typical query is tiny. The heavy ones aren't.
+
+And there are things it leaves out. Training the models. Building the data centers. Making the chips. For training, the post says it adds roughly two point four watt-hours per query so far, for one flagship model.
+
+OpenAI also says average electricity per query fell twenty-seven percent between March and July. Water fell forty-nine. Mostly software, it says. Fair enough. But efficiency per query isn't total demand. If we all send more, the total still climbs. And that's exactly what a senator is worried about when he talks about your power bill.
+
+Oh, and there's a quieter argument going on between the labs. It matters for where all this goes.
+
+Last week, OpenAI's chief scientist floated an idea. Use a number called pretraining loss to pace how fast frontier models get built. Loss is, roughly, how well a model predicts the next word while it's learning. Anthropic wrote back on the fourth. Its answer: loss is useful. But it's not enough.
+
+Why? Because the big recent gains came from reinforcement learning. That's training by trial and reward. And that barely moves the loss number at all. So cap loss, and you might just push labs toward the method Anthropic thinks is riskier. That's Anthropic's argument, and its own reading of other labs' models. Not settled fact.
+
+Its alternative is a mix. Overall capability scores. Tests for whether a model can dodge its monitors. And how much AI is speeding up AI research. Nobody's agreed to any of it. But it tells you the pacing debate has moved from whether to how. Which is a different conversation.
+
+One more thing before I go. Quickly.
+
+A Google engineer, Jeff Klinger, resigned publicly yesterday after fourteen years. He cites the pace of AI development, and AI being used to improve AI. TechCrunch asked Google for comment. There's none in the piece. And that's his account. We haven't read the letter ourselves.
+
+So, to pull it together. The industry's asking for rules. Congress is starting to write some. And the money that's meant to pay for all those buildings is, apparently, getting harder to find. We'll see how long that holds.
+
+That's the Artificial Record for Thursday. The AI industry, on the record. Everything we cited, with links, is at artificialrecord.com.
