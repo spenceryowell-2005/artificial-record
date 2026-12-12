@@ -1,0 +1,69 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Here's the thread today. Who's hitting the brakes, and who's just getting slowed down. Good morning.
+
+Start with OpenAI. The Wall Street Journal reported that OpenAI missed most of its revenue targets in November. Now, we haven't read the Journal piece. It's paywalled. What we have is TechCrunch's summary, and The Decoder's, and both say they're relaying the Journal. So treat all of this as the Journal's reporting, not ours.
+
+Here's what they say. Enterprise sales came in forty-two percent short of target. Corporate customer sales grew about one percent from October. Consumer subscriptions grew about six percent, but that missed the goal too. And three big customers, GitHub, Jane Street, and OpenRouter, reportedly cut their spending sharply. The Decoder says those three spent ninety-five percent less on the last model than on the one before it.
+
+Neither account has a word from OpenAI. So, no comment on the record.
+
+Why does it matter? Well. One month's numbers can mislead. Companies miss targets. But this is the second Journal story in a week describing a plateau. Last week it was annualized revenue sitting around fifty billion dollars. And OpenAI put out its newest model, GPT-6.3 Astra, just yesterday. The Decoder says that's reportedly meant to get growth moving again. That's their read, not OpenAI's.
+
+And here's the thing for anyone buying this stuff. If big customers really can cut spending that hard, that fast, then they've got more leverage than the price list suggests.
+
+So. That's the company that's slowing down because the market's pushing back.
+
+Now the company that's slowing down on purpose.
+
+Anthropic. Yesterday we covered its risk update, the changed ratings. But the same post has two details we skipped, and they're the interesting ones. In Anthropic's own words, quote, "we've delayed pretraining for our next frontier model until January." And it says that could stretch further.
+
+Pretraining's the big first stage. It's when a model learns from a huge pile of text. It's the most expensive part of the whole thing. And Anthropic's saying it's put that on hold.
+
+It also says it's, quote, "experimenting with a 14-day waiting period" before using new models to speed up its own research. Two weeks. But it says that wasn't in effect for the models covered by this update, and it might change.
+
+Smaller experiments and work on existing models? Those haven't stopped. Anthropic says so.
+
+Now, TechCrunch has a separate piece with some bigger numbers. It says Claude's share of Anthropic's research work went from about one percent to about twenty-six percent between February and August. And that a November report from a group called METR put AI at roughly eighty percent of the recent speedup. METR called that highly uncertain, by the way. Those numbers are TechCrunch's reporting. They're not in Anthropic's post. I looked.
+
+Same article: two former lab employees have joined an advocacy group called Encode. They're backing a California bill that would let the state cap computing power for frontier research. It hasn't passed. It's a bill.
+
+What's the takeaway? A leading lab said, on its own site, that it paused its biggest job over risk. Regulators'll notice that. It's a template for what a mandated pause might cost.
+
+Okay. Third thing. This one's a little grim.
+
+Maryland's governor declared a state of emergency on Friday. The Associated Press says attacks on unemployment portals started December fourth. At least seventeen states were hit, according to one official. We're talking unemployment systems, payment systems run by a vendor called CGI, and some health insurance exchange sites. Maryland's calling in National Guard members who specialize in cybersecurity.
+
+And the AI part. AP says the attacks are, quote, "believed to have been assisted by artificial intelligence tools." Believed. Nobody's said who did it. The Labor Department's leading a criminal investigation. So that's an official belief, not a finding. We don't know what the tools actually did.
+
+What we do know is the scale. The same vendors failing in many places at once. If you sell software or payments to government, expect questions.
+
+One more, quickly. Congresswoman Maxine Waters, the top Democrat on the House Financial Services Committee, wrote to the SEC on Friday. She wants an investigation into Nvidia's decision to bring Jensen Huang back as CEO on November twenty-third. She alleges the president pressured the board. Those are her allegations. Her own press release says so. She's asked for a written answer by December twenty-third. A letter from the minority party doesn't force the SEC to do anything. So watch for whether it responds.
+
+One more on the cyber side, because it connects. OpenAI published a post on December eighth about using its own models to find security holes. It says a researcher at a firm called Searchlight Cyber used OpenAI's tools to find a chain of flaws in software shared by Microsoft Exchange and SharePoint. On one tested Exchange server, OpenAI says, an attacker could run code without even logging in. That's the bad kind.
+
+OpenAI says it told Microsoft and the US cyber agency first, and used its own tools to build temporary protections while Microsoft wrote the patch. And Microsoft's update, OpenAI says, shows the problem reaches beyond those two products. We haven't read Microsoft's advisory. So that's OpenAI's account.
+
+Same tools. Defenders on one side, and, if officials are right in Maryland, maybe attackers on the other.
+
+Then there's Britain. The UK's AI Security Institute published three draft practices for frontier labs on Wednesday. Drafts. Not rules. One asks labs to show that harmful AI activity inside their own systems would be caught in time, even if the system's trying to hide. Another asks for a named senior person who's accountable for accepting the risk before a big training run. You can see why that sounds familiar after the Anthropic news. The institute's careful to say that following these wouldn't be enough, on its own, to call a developer safe.
+
+Last, the hardware side. Because it didn't slow down at all.
+
+Broadcom reported on December ninth. Revenue, thirty-five point four billion dollars, nearly double. AI chip revenue, twenty-two point three billion. Up two hundred forty-five percent. Those are Broadcom's figures, from its filing.
+
+Then there's a modeled estimate from SemiAnalysis. They think the real bottleneck for data centers is electricians. They project American data center capacity going from thirty-nine gigawatts to two hundred sixty-nine by twenty-thirty. A gigawatt's about one big nuclear reactor. So picture two hundred and thirty more of those. And they estimate Virginia needs around fourteen thousand electricians against a local pool of about seventy-seven hundred.
+
+They say the country has enough workers overall. They're just in the wrong places. Now, that's their model, and their assumptions. It's not government data.
+
+So that's the day. One company slowed by its customers. One slowing itself. And a country trying to find enough people to wire the buildings.
+
+That's Artificial Record. The AI industry, on the record. Full sources are at artificialrecord.com.
