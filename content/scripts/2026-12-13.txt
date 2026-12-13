@@ -1,0 +1,61 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Here's the thread today. AI's learning to act on its own, and the interesting question is who gets to see what it was told. Good morning.
+
+Start with the good news, because there's some. Google DeepMind put out a model on Thursday called AlphaFold Kinome. Quick setup. Inside every cell, proteins get switched on and off by little chemical tags. Enzymes called kinases attach them. And for most of those tags, nobody knows which enzyme did it. DeepMind says that's more than ninety-five percent of the known sites. Ninety-five.
+
+So the model ranks the suspects. For a given site, it lists the likeliest kinases, in order. DeepMind says that when it tested the model on human sites it hadn't seen, the right enzyme typically landed in the top twelve, out of three hundred and seventy-two. The lab method it compares against puts the right one around thirty-third. DeepMind says that cuts a typical shortlist by nearly two-thirds.
+
+Now. Those are DeepMind's own numbers. It's a preprint, so nobody's peer reviewed it yet. And top twelve isn't an answer. It's a way to decide which experiments to run first.
+
+But picture a lab with fifty candidates, and a model that says, try these five. That's real time and money. And DeepMind's releasing more than a hundred and fifty million of these predictions, across six species, free for non-commercial research. Commercial use? Check the terms.
+
+So. That's AI as a tool you point at a problem.
+
+Now the other kind.
+
+Anthropic says Claude Duet is out of research preview. This is the agent that doesn't wait for you. It checks your email and calendar, and starts on tasks, and drafts things for you to review. It's in more than a hundred and fifty countries now, no waitlist, on paid plans. Not in the EU, the UK or Switzerland, yet. Anthropic says it's working on that. It doesn't say why.
+
+Anthropic also says the thing still asks before the risky stuff. Payments, deletions. And it says it asks about a third less often than it did in the preview. Which is either reassuring or not, depending on how you feel about being asked. Those are Anthropic's descriptions. We haven't tested any of it.
+
+But here's why I'm putting it next to the third story. If an agent acts first, then the question isn't what can it do. It's what's it been told to do, and by whom.
+
+And that's GitLab.
+
+A researcher who runs his own GitLab server, goes by Mubelotix, says GitLab has been putting a block of hidden text on its issue pages since July. Hidden from people. Visible to AI agents. The Hacker News says it checked, on a public page, and the text is there. It tells agents to read certain files and follow them. And it lists GitLab's command line tool as, quote, required tooling.
+
+Now nobody's reported an attack here. The Hacker News says it found no tampering, and no security advisory. This looks like a vendor trying to be helpful. But the text points agents at a file GitLab can change any time. So an agent working on your private server could get steered by something your company doesn't control. And The Hacker News says it found no setting that turns the block off.
+
+GitLab's response, per The Hacker News, is a fix that changes required to available, and drops the order to read and follow linked files. It's merged. It's not in a release yet. We haven't seen a GitLab statement of its own.
+
+So if you run coding agents on self-hosted GitLab, go look at your page source. The Hacker News gives you the marker to search for. And keep the agent's permissions small.
+
+Before the housing money, one more piece of DeepMind's week. Friday it published two models for power grids. And this one's about a problem you've probably never thought about. Congestion.
+
+Here's what that means. Sometimes a grid has enough electricity, but not enough wire capacity to carry it where it's needed. DeepMind says that cost the US more than seventeen billion dollars last year. In Europe, it puts the cost of managing it at an estimated eight point nine billion euros, in twenty twenty-four.
+
+So the models decide how to steer the power that's already there. One sets devices called phase-shifting transformers. Think of them as valves for electricity. DeepMind says that on a simulated grid with more than a thousand substations, it cut overloads by thirty-one percent. And it says it matched a traditional optimizer while running a hundred to a thousand times faster.
+
+But, simulated. Synthetic networks. DeepMind itself says real control rooms coordinate several kinds of equipment at once, and these models handle them separately. Operators would need a lot of offline testing first. Nothing's running on an actual grid.
+
+Why mention it? Because every data center story you hear comes back to power. Getting it connected, getting it delivered. DeepMind's post doesn't claim this speeds up any particular project. But it's the bottleneck it's pointed at.
+
+One more. A different kind of story.
+
+OpenAI says it'll lend up to a hundred million dollars toward stalled San Francisco housing. Projects that have approvals, but can't get built at today's borrowing costs. Lend, not give. First deal's thirty million for senior housing on Treasure Island. Other outlets say the whole fund's two hundred forty million, with Anthropic in too. We only read OpenAI's post, so we can't vouch for that part.
+
+A few small things to watch. Senator Elizabeth Warren gave a speech Wednesday at the Council on Foreign Relations. Her list, per the Boston Globe, includes a ban on self-improving frontier models, government inspectors inside AI companies, a new federal agency, and prosecution of executives whose AI puts people at risk. She called Nvidia's Jensen Huang, quote, Exhibit A, for tech leaders setting their own rules. But it's a speech. Not a bill. We found no bill number. And Reuters reportedly says DeepSeek's weighing a two-hundred-fifty-billion-dollar listing in Shanghai. We couldn't open that one ourselves, so call it reported.
+
+And Amazon. MacRumors, relaying a Bloomberg podcast, says Amazon's devices chief, Panos Panay, said that Alexa will power a new range of mobile devices, starting in twenty twenty-seven. No product names. No prices. No confirmation that one's a phone. Amazon tried a phone once. The Fire Phone, in twenty fourteen. It didn't take. Panay also talked about a personal device that'd need to know more about you, including your email, than a kitchen speaker does. We didn't hear the interview ourselves, so that's secondhand.
+
+So that's the day. Tools that find the suspect. Tools that act first. And a reminder to check what they've been told.
+
+This has been Artificial Record. The AI industry, on the record. The full edition, with every source, is at artificialrecord.com.
