@@ -1,0 +1,53 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Here's the thread today. The labs are shipping faster tools, and at the same time, writing down limits on themselves. Good morning.
+
+Start with OpenAI. Friday it released a model called GPT-6.3 Astra. It calls it the new flagship. And the price didn't move. Eight dollars per million tokens going in, forty coming out. Same as the last one. But OpenAI says you get a quarter more speed, and three times the usage limits on the paid plans.
+
+Now. The benchmark table. That's OpenAI's own. It picked the comparisons, it picked the settings. On a coding test called Terminal-Bench, it says Astra scores sixty-seven percent. Anthropic's models, sixty-five point eight. Close. And on a couple of other tests, Anthropic's Fable five-point-two actually comes out ahead, by a hair. The big gap is a legal-agent test, where OpenAI says seventeen percent against four. Nobody else has run that. So, take it as a claim. And it's worth saying plainly. When a company grades its own homework, it tends to pick the subjects it's good at. That doesn't make the scores wrong. It means you wait for somebody independent to rerun them.
+
+There's one more line in there worth hearing. OpenAI says that under its own safety framework, this model sits at the top level, "Critical," for cybersecurity. Same as the last one. And it admits its safeguards may block legitimate security work more than they should. That's a company saying, out loud, that its own guardrails are clumsy.
+
+And then Monday. OpenAI launched something called Skydive. It's a Mac feature, inside the ChatGPT desktop app. You talk, and it runs your computer. Clicks, types, moves between apps. It starts on the first step while you're still explaining the task.
+
+OpenAI says it's about seventeen times faster to respond than its old computer-use feature. And on one standard test, two minutes a task instead of eleven. Again, their numbers.
+
+What's different is how it watches. It's not taking screenshots and waiting. It's a live stream of your screen. OpenAI says it doesn't save the video or the audio. It may keep a transcript and action logs if a safety check flags something. And it pauses before things like sending a message or deleting a file. That's their description. We haven't tested it.
+
+And it's not available for Pro users in the EU, the UK or Switzerland yet. "Coming soon." Anthropic did the same thing with its Duet agent last week. So that's a pattern. Agents that watch your screen, launching everywhere except the places with the strictest privacy law.
+
+So. That's the speed side.
+
+Now the brakes. Anthropic published an update Thursday to its August risk report. And it raised two ratings. Alignment risk, which is basically, is the model pursuing something its makers didn't intend, went from "very low" to "low." And the risk from automating AI research itself went from "low" to "uncertain."
+
+Here's what I find interesting. Anthropic says this isn't because anything went wrong. No incident. It says its best internal model is much more capable than the ones it assessed in August. And that makes it harder to be confident. Which is an odd thing to say about your own product. It also says its assessment leans partly on subjective judgment.
+
+And then the action. Pretraining for its next frontier model is delayed until January. Maybe longer. Smaller runs continue. It's testing a fourteen-day wait before new frontier models get used for its own capabilities research. And its most capable models now have to run on highly restricted computing clusters, because, Anthropic says, no frontier developer has security strong enough to stop the best-resourced attackers from stealing model weights.
+
+Now, that's all self-assessed. Nobody outside checked it. But pausing a training run costs something. It's not just a pledge.
+
+Then Monday, OpenAI published its own version. A post from its head of alignment. It says OpenAI won't allow full recursive self-improvement. Meaning, AI improving itself with no human step in between. Humans review the evidence before big training runs. Named owners sign the safety cases. And there's a line that stuck with me. OpenAI says it would, quote, rather never build superintelligence than build it in a way that gives up human control. And it asks every other lab to say the same.
+
+It's a statement of intent, though. No dates. No numbers. Worth watching whether it turns into either.
+
+One more thing from Washington. Friday, the White House issued a memorandum on cybersecurity, titled "in the era of super intelligence." It's not about AI policy so much as housekeeping. Every civilian agency has thirty days to list everything it has facing the internet. Ninety days to assess the risks and close what it can. And it tells the Justice Department to go easy on people who report weaknesses in good faith. The memo creates no enforceable rights, and it depends on funding. Still, the first order is basic. Know what you've got exposed.
+
+And a couple of small ones. Broadcom reported last Wednesday. Its AI chip revenue for the quarter was twenty-two point three billion dollars. That's up two hundred forty-five percent from a year ago. And it guided to twenty-six billion next quarter. Those are the company's numbers, and we didn't verify any stock moves.
+
+And OpenAI put twelve math papers on GitHub Saturday. One claims a proof of the extended Riemann hypothesis. That's one of the most famous open problems there is. But the page itself says nothing's been peer reviewed, and it records an earlier paper that had a sign error and got withdrawn. So. Interesting. Not established.
+
+And Google. Back on December second, it announced two new voice models. Gemini 4 Live and Live Translate. Google says the first sound comes back in about four-tenths of a second. Before, it was more than a second. It says translation now covers more than seventy languages, and starts in under two seconds instead of over three. Those are Google's figures. One detail I liked. Voice cloning is locked to the highest developer tier, and it needs spoken consent from the person being copied. And all the audio carries an inaudible watermark.
+
+And Anthropic ran a survey. Almost half a million people, a hundred and eighty countries, all recruited through Claude. In richer countries, the top request was safer AI. In poorer ones, it was cheaper, easier access. And here's the split. People mostly said AI helped them personally. Seventy-six percent. But eighty-two percent of stories about its effect on other people were negative. Which says something about how we judge this stuff. Though, it's a self-selected sample, and Anthropic ran its own study. So weigh it.
+
+That's the day. Faster tools. And the labs writing down what they won't do. We'll see which one holds.
+
+This has been Artificial Record. The AI industry, on the record. The full edition, with every source, is at artificialrecord.com.
