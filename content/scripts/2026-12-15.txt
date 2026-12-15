@@ -1,0 +1,69 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Tuesday's story is about who's paying for the machines, and who gets to use them. Two companies filed numbers on Monday, and they tell it from opposite ends. Good morning.
+
+So. Cloudflare first.
+
+Cloudflare is the company that sits in front of a big chunk of the internet. Websites use it for speed and security. On Monday it said it'd signed a seven-year contract worth more than eight and a half billion dollars. With an AI company. It didn't say which one.
+
+Now, one outlet's headline calls the customer a "major AI lab." That's Bloomberg's wording. Cloudflare's own release says only "a leading U.S.-based AI company." So we don't know who it is. Keep that in your head.
+
+Here's what we do know. Most of the money, about seven point nine billion, is for CPUs. Plain old processors. Not the graphics chips everybody talks about. And the reason, Cloudflare says, is agents. An AI agent spends a lot of its day running ordinary code, calling services, waiting around. That work doesn't need a fancy chip. It needs a lot of ordinary ones.
+
+And Cloudflare has to build them first. It estimates about two point three billion dollars of new equipment. It's got five point one billion in cash. So that's roughly forty-five cents of every dollar it has on hand, spent up front, for one customer. The company says it'll pay out of cash. Which is fine. But it's a real bet on one contract.
+
+CNBC reported the shares jumped about nine percent after hours. That's CNBC's number, not ours.
+
+Okay. Oracle's the other end of the same story.
+
+Oracle reported its quarter, also Monday. Revenue, twenty-two point one billion dollars. Up thirty-eight percent. And then this number. Six hundred thirty-eight billion. That's the revenue Oracle has signed contracts for but hasn't booked yet. Up a hundred and fifteen billion from a year ago. Those figures come straight from Oracle's release.
+
+Now here's where it gets interesting. The rest of what I'm about to say comes from TechCrunch's account of the earnings call. We haven't seen a transcript. So hold it a little loosely.
+
+TechCrunch says Oracle burned about twenty-four billion dollars in cash this quarter. Twenty-four. In three months. Oracle's explanation is that it's building data centers faster. It finished a one-gigawatt campus in Abilene, Texas, ahead of schedule. A gigawatt's about one large nuclear reactor. And analysts, TechCrunch says, were expecting that six hundred thirty-eight billion to be closer to six hundred eighty-nine. So it came in light.
+
+And yet. Oracle says it's, quote, "fully funded" through 2030. How? It points to about a hundred and ten billion dollars in costs it expects to push onto someone else. Customers prepaying. Customers supplying their own hardware. Vendors financing equipment. That last one includes a fifteen point seven billion dollar facility from a vendor Oracle didn't name. The CFO said the details will show up in the quarterly filing.
+
+So that's the thing to watch. Not the revenue. The revenue's growing. It's the filing.
+
+Put those two together. Cloudflare spends first and gets paid later. Oracle's doing the same, at a far bigger scale. Its capital spending this fiscal year is guided at ninety to ninety-five billion dollars. A big backlog of contracts and a funded build are two different things. The first is a promise. The second is concrete, and power lines, and people on a site. Oracle says it's got the second covered. We'll see the paperwork soon enough. Right now the first one's way ahead of the second.
+
+Alright. The other end. Who gets to use this stuff.
+
+Google launched a new Gemini agent. It's a tab in the Gemini app, and it keeps your tasks in one running conversation. According to Google, it gives you a morning rundown. Flags schedule conflicts. Nudges you about an unpaid invoice. It reads your Gmail, Calendar, Drive. In some places it'll even phone a business for you.
+
+It's free. At least for eligible users. And it starts in just four countries. The U.S., Canada, Australia and South Korea. More next year, Google says.
+
+Here's a small detail I liked. It tells you something. The upgrade to Gemini Live, the voice mode, rolls out worldwide. In more than seventy languages. But a footnote carves out the UK and Europe. So the place where the rules are tightest gets it last. Or not at all, yet.
+
+Everything about what this agent can do is Google's claim. Nobody's tested it independently. Worth saying. And honestly, that's true of most agent launches right now. The demo's always smooth. The Tuesday morning with a real inbox is where you find out. Ask me in a month.
+
+Now, the access question has a second chapter, and it's in Britain.
+
+Meta has its own agent. It's called Muse. It launched in the UK on November twenty-third. And around then, according to the UK's competition regulator, Meta moved to cut off rival AI agents from WhatsApp.
+
+So on December ninth, the regulator, the CMA, opened an investigation. Five days later, Monday, it issued an order. Meta has to let rival agents keep reaching UK users on WhatsApp, on terms no worse than they had on December eighth. While the investigation runs.
+
+That's an interim measure. It's temporary. And the regulator was careful to say it doesn't prejudge anything. Nobody's been found to have broken the law.
+
+But the fines if Meta ignores it? Up to five percent of worldwide turnover. Plus a daily penalty. The CEO, Sarah Cardell, said the CMA acted quickly because of, her words, "Meta's imminent threat to remove rival AI agents from WhatsApp."
+
+It's the second time this year. The European Commission did something similar in June.
+
+And why does it matter? Because WhatsApp is how a lot of people reach anything online. If you're an assistant startup and your door is WhatsApp, someone else owning the door is a problem. For now, in the UK, they can't lock it.
+
+So here's the line I'd draw. The money side is about building enough capacity before the cash runs out. The access side is about who gets through the front door once it's built. Different problems. Same week.
+
+Couple of quick ones, because there's a theme here too. Things people can use, and things people pushed back on. Apple's pulled two Apple Watch AI features. One summarizes conversations around you, the other keeps a fifteen-second transcript. Bloomberg reported it, quoting an Apple spokesperson. The privacy objections were the problem. No new date. Apple says it's still refining them.
+
+And Perplexity's CEO says the company raised at a thirty-five billion dollar valuation, with Nvidia's backing. That's a LinkedIn post, relayed by TechCrunch. He didn't say how much it raised. So, a valuation with no amount attached.
+
+That's it for today. That's the Record for Tuesday. It's Artificial Record. The AI industry, on the record. Full edition, with every source linked, is at artificialrecord.com.
