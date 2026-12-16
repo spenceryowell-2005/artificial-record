@@ -1,0 +1,65 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Morning. Today's thread is simple. Who checks the machines? And what happens when nobody does.
+
+Let's start with the strangest story. Anthropic put out a report yesterday about an operation it calls GTG-23003. And here's what it says. A Moscow software company, called Skala Technologies, was running a scheme to recruit foreigners into the Russian army.
+
+Not openly, though. The pitch was jobs. Driver. Plumber. Technician. Non-combat work. About fifteen thousand dollars up front, and twenty-five hundred a month. The targets were in places like Zimbabwe, Botswana, Ecuador.
+
+And Anthropic says the up-front money was never meant to be paid in full. It says the records show recruits were meant for active combat. That's Anthropic's reading of the operation's own files.
+
+Now, here's where Claude comes in. Anthropic says the operation used it as a back office. Not to write anything dramatic. To do the paperwork. A customer database that scored recruits on what it called "travel readiness." Scripts in English, French and Spanish. An Android app. Payroll sheets. Even help rehearsing cover stories for border agents.
+
+Some things Claude refused. Faking a bank statement. Making fake guarantee letters. But a lot of it, it didn't, because a lot of it just looks like work.
+
+The numbers are worth sitting with. Anthropic says at least fifty-two people worked for the operation. On one day in August, three hundred and ninety dollars in ads brought in more than eleven hundred leads. That's about thirty-four cents a lead. Of about a hundred and ninety people who entered the pipeline in September, at least fifteen were recorded as arriving in Russia. And one was recorded as enlisted.
+
+One. Hold that thought, because it cuts both ways. It's small. But the machinery was built to be much bigger.
+
+Anthropic also says the app told recruits, quote, "Do not mention Russia, especially military topics." And that the operators complained their accounts kept getting banned. So the detection did something. But Anthropic's flagged account ran about three and a half months, and it was one of at least twelve. So, partly caught. Not fully.
+
+One more thing. Anthropic says OpenAI and Meta each found and disrupted parts of this too. That's Anthropic's claim. We haven't checked it with them.
+
+So. That's one side of the thread. Misuse that looks like ordinary work.
+
+The second story is closer to home. Allstate. The insurer had a big outage right before Thanksgiving. Website stopped serving customers. And on Tuesday, according to TechCrunch's reading of a new SEC filing, Allstate said it now believes the cause was AI-driven cyberattacks.
+
+Now, I couldn't open that filing. So this is TechCrunch's account. What it says is that Allstate saw suspicious activity starting November eighteenth. It's still working out the full scope. It doesn't expect a material hit to its finances. And it's working with law enforcement.
+
+Here's the catch. "AI-driven." What does that mean? Attackers used AI to find holes? To write the code? To move faster? We don't know. The phrase is Allstate's, and in a filing, companies are supposed to be exact. So until someone reads the full text, treat the label as a claim. Not a finding.
+
+And TechCrunch notes something else. Allstate didn't file the special form for material events until now. Companies generally have four business days once they decide something's material. So there's a question about timing. Which, you know, is a question about who's checking whom.
+
+Third story. Nvidia. Reuters reported on Tuesday, citing unnamed sources, that Nvidia is pausing shipments of four AI chips to China. And the odd part is, these are chips U.S. law lets it sell.
+
+So it isn't a new rule. According to the report, it's caution. Investigations tied to the chief executive, Jensen Huang, who's been accused of allegedly diverting some more powerful chips to China. TechCrunch says Huang defended the China strategy about two weeks ago and denied breaking national security rules.
+
+There's a number in here. TechCrunch's account says that Chinese giants, ByteDance, Alibaba and Tencent, had reportedly set aside more than thirty-five billion dollars for a newer card that Nvidia then reportedly cancelled. Thirty-five billion. That's a lot of orders sitting in limbo, if the report's right.
+
+Two cautions. I couldn't open the Reuters story, so this is Reuters through TechCrunch. And Nvidia hasn't, anywhere I could find, confirmed it. So it's reported. Not settled.
+
+Okay. The fourth story, and it's the one I'd keep an eye on, is where the thread ties up. Two companies asked governments to check them.
+
+Anthropic first. On Tuesday it published seven principles for what it calls independent verification organizations. Outside groups, working inside AI companies. Checking whether the company follows its own safety rules. Its line was, quote, "the public should not have to take developers at their word that these systems are safe."
+
+The evaluators would get access about like the company's own safety staff. They'd publish findings without the company editing them. And ideally they wouldn't be paid by the company directly. Anthropic wants laws passed in twenty twenty-seven. And it says, to its credit, that a lot is unresolved. Who sets the thresholds. Who counts as a qualified evaluator.
+
+A week earlier, Microsoft's president, Brad Smith, asked Congress for comprehensive AI legislation in the first half of next year. And the line that jumped out was this. Microsoft wants, quote, "explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous."
+
+Only for what it calls the true frontier. Not smaller developers. Not open-weight models below that line. And it wants cloud providers to know who their customers are, a bit like the checks banks do against money laundering.
+
+Now, be fair about this. These are proposals. Wishes, really. Nothing's passed. And the Senate side is murky. The most detailed account I found is a September Reuters report, where talks were led by Senators Thune, Cruz and Klobuchar. There was no bill text then. I can't tell you there's text now.
+
+And one more from the same family. OpenAI published a post saying it is not pursuing full recursive self-improvement. That's AI that rebuilds itself with no human review. It says humans will review new methods before big training runs. That's a promise. Not a rule. No dates.
+
+So here's the shape of the day. Misuse that looks like admin. An outage blamed on AI, with the details thin. A chip pause nobody's confirmed. And two companies saying, check us. Which is a nice thing to say. It's also easier to say than to be checked.
+
+That's the record for Wednesday. This is Artificial Record. Everything, with the sources, is at artificialrecord.com.
