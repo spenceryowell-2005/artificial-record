@@ -1,0 +1,63 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Morning. Here's the thing about today. The money going into AI infrastructure is real, and it's showing up in filings. The effect on workers? That's a lot harder to see. Same goes for who's attacking whom with AI.
+
+So let's start with the money.
+
+Oracle reported its quarter on Monday night. Revenue was twenty-two point one billion dollars. Up thirty-eight percent. The cloud part, which is basically renting out computing power, was fourteen point three billion. Up eighty percent. And Oracle says it signed forty-two billion dollars of new cloud contracts in the quarter, with Google and Meta among the customers.
+
+Now. Here's the part that doesn't make the headline. Oracle's free cash flow was negative. Negative twenty-four billion dollars, in one quarter. That's cash going out the door, mostly on building data centers. And the company says it still plans to spend ninety to ninety-five billion this fiscal year.
+
+So the demand is there. And the bill for it is enormous. Both are true.
+
+Oh, and one more thing. Oracle reports a backlog of signed contracts, six hundred thirty-eight billion dollars. A financial site says that's actually down from the quarter before. Oracle's release doesn't explain that, and a research firm offered a theory, but it isn't Oracle's theory. So treat it as a question, not an answer.
+
+Then there's Cloudflare. They filed a document with the SEC on Monday. It says they signed a deal on December tenth with one customer. A, quote, leading US-based AI company. That's all it says. No name.
+
+The deal is worth about seven point nine billion dollars in payments. Press coverage puts the headline at more than eight point six billion, because it also counts a cloud-services commitment on top. Cloudflare didn't spell that out in the filing we read, so that bigger number is the press's.
+
+What's interesting is what's being bought. Not the fancy graphics chips. Ordinary processors. The workhorse kind. The kind of thing an AI agent leans on while it's doing a job, running tools and browsers and so on. Though, to be clear, the filing doesn't say why the customer wants them. That part is interpretation.
+
+Cloudflare expects to spend about two point three billion dollars building this, mostly between now and mid next year. And the customer doesn't owe anything for capacity that hasn't been delivered. So Cloudflare's got to hit its schedule. That's the risk. One customer, no name, and a build the customer can walk away from if it runs late.
+
+Okay. So that's the money. Now, what's it doing to people?
+
+Anthropic put out its Economic Index report on Tuesday. And I want to be careful here, because it's Anthropic studying the economy and also Anthropic's own users.
+
+Here's the finding. In the most AI-exposed American industries, output per hour is up more than twenty percent since late twenty twenty-two. In the less exposed ones, it's up three. That's a big gap. Anthropic estimates AI added somewhere between a third of a percentage point and one point a year to US productivity growth since twenty twenty-five. And the authors say plainly, AI probably isn't the only reason. Remote work, interest rates, trade. They say the gap held up after adjusting for those, but still.
+
+Now the other half. Unemployment is four percent. The gap between exposed workers and everyone else hasn't moved since twenty twenty-two. Pay growth? No clear AI effect either. So productivity's up in places, and nobody's paycheck is obviously showing it.
+
+And then the caveat. And I think this one's the real story. Recent college grads, twenty-two to twenty-four, are about two percent of the labor force. So if their prospects fell off a cliff, the overall unemployment number would barely twitch. The report says that itself. It also notes enrollment in computing majors is down almost twenty percent from its peak.
+
+So when you hear "no visible effect on jobs"? Read it as, no effect in the number we can see. Not the same thing.
+
+One more story. A security one.
+
+Microsoft published a report on Monday about an attack on the update system for a program called SerDia. It's engine-diagnostic software from the German company DEUTZ. Attackers broke into the hosting service behind the updates, and pushed malicious ones. They stole passwords and other credentials. Microsoft says more than a thousand devices, across hundreds of companies.
+
+And here's the AI angle. Microsoft says the attackers rewrote and re-sent their data-collection script seven times in under two hours. Versions eight through fourteen. That pace, plus some naming patterns, led Microsoft to assess that an AI agent framework was probably running the attack. It points to a tool called ARTEX, or something derived from it.
+
+But. Listen to how Microsoft says it. Its confidence in naming the specific framework is lower. And it says the scripts and naming alone don't prove an agent was in charge. So this is a company reading clues. Which is a reasonable thing to do. But it isn't a confession.
+
+One detail worth knowing. Microsoft says DEUTZ's own website wasn't reported as compromised. The problem was the third-party service hosting the updates. Which is the usual shape of these things. You trust the updater, so you trust whatever it hands you. And that's exactly what the attackers counted on.
+
+If you run that software, the advice is simple. Isolate the machines, block the updater, and change your credentials. Reinstalling the software doesn't clean it.
+
+Before that, one smaller thing I liked. Anthropic, Arm, and a research campus called Janelia put out a post on Wednesday about what they call the Model Hardware Standard. The idea's pretty simple. A common way for an AI agent to run physical gear, with safety limits set for each device. A robot arm. A camera. Even the chip inside a temperature sensor.
+
+Anthropic says it's named partners. Infineon, NXP, Universal Robots, Amazon's agent toolkit. Some are building it in, some are just exploring. It's a research preview. And the post gives no performance numbers at all. So it's a direction, not a result. But it tells you where agents are headed. Out of the browser, and into the factory.
+
+Last thing, quickly. At the G20 in Florida on Tuesday, President Trump said, and this is a quote from the Associated Press, the United States totally rejects any attempt to build a, quote, globalist regime to restrict or overregulate super intelligence. But he also said he'd be open to talking guardrails with China. Meloni of Italy and Finland's Alexander Stubb pushed the other way. And the leaders' joint statement? Nothing concrete. The UK takes over the G20 next year and says AI will be at the top of its list.
+
+So. Money moving fast. Workers, so far, a question mark. And the attackers may be getting help from software too. We'll keep watching all three.
+
+That's Artificial Record. The full edition, with every source linked, is at artificialrecord dot com. Talk tomorrow.
