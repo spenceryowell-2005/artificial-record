@@ -1,0 +1,65 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Good morning. Today's question is who gets to check the AI labs' homework. And right now, a lot of people are trying to answer it at once.
+
+Start with the courts. On Wednesday, four state attorneys general filed a lawsuit in federal court in Rhode Island. Rhode Island, Kentucky, New Hampshire, New Mexico. Two Democrats, two Republicans. That matters, because it's hard to wave away as partisan.
+
+Who're they suing? According to the Associated Press, Anthropic, Google, OpenAI, Meta, SpaceX. And some Chinese developers too. Alibaba, DeepSeek, Moonshot, Zhipu.
+
+What do they want? Independent safety review before a model's released. They've asked for a preliminary injunction. That's a court order that applies while the case plays out. And the measures they list go further than review. A halt on deploying and developing advanced models until an outside monitor signs off. Public reporting of incidents and near misses. At least ten percent of computing power spent on safety research.
+
+Their line is, quote, "AI companies should not be their own safety inspectors." End quote.
+
+Now, a couple of caveats. The complaint says it isn't anti-AI, and it seeks no money. And I haven't seen the complaint itself. This is from press accounts, so check the filing before you lean on the details. OpenAI said its earlier safety announcements were, quote, "responsive to the general concerns." The other companies hadn't responded to the AP.
+
+And a preliminary injunction is a high bar. Nobody's granted one. But it hands lawmakers a template.
+
+Which brings me to Anthropic. One of the defendants. On Tuesday it published seven principles for putting independent evaluators inside AI companies. Not outside, looking in. Inside. With access about equal to the company's own safety staff. Reports published without the company editing them. Anthropic wants lawmakers to require this in 2027.
+
+So. A company being sued, saying yes, we'd like to be checked. You can read that as principle. You can read it as getting ahead of the rules. Probably it's a bit of both.
+
+Now the second thread. Same day as the lawsuit, the Federal Trade Commission announced a settlement with Google. One billion dollars. That's the largest penalty ever for breaking the children's privacy law, the one that covers kids under thirteen.
+
+The FTC's allegation is that Google switched Gemini on by default for children under thirteen. Without properly telling parents and schools. Without getting consent. And that Google misled parents about what they could control.
+
+The complaint goes further. It says Google ignored employee warnings. It says internal testing showed the kids' version could talk about vaping and sexual encounters. Those are the FTC's allegations. They're in a settlement, not a court finding. And the FTC's release, as I read it, doesn't say whether Google admits any of it.
+
+What Google has to do is the interesting part. Offer a version of Search without the AI chat modes. Call it Web mode. Give parents an on-off switch for Gemini. Delete the data it collected from kids, with some exceptions. And it can't charge extra, or punish anyone, for picking the plain version.
+
+So the penalty's about how the product was switched on. Not about what the model said. If you ship a chatbot into anything kids or schools touch, that's worth sitting with.
+
+A judge still has to approve it. That's in Northern California.
+
+Third story. Anthropic again, but this time it's biology. On Thursday it released something called Claude Conjectures. It's a catalog of several hundred candidate discoveries, produced by teams of Claude agents combing public genetics and protein data. They ran for about two months.
+
+One method is called genome gazing. You hand the model up to sixty-four thousand letters of raw DNA and ask what patterns it sees. No specialist software.
+
+The examples are fun. Genetic codes read in units of four, eight, even sixteen letters, instead of three. A gene active in the human brain that nobody'd noticed. A family of shark smell receptors. Hundreds, maybe thousands of copies per species.
+
+Now here's the part I like. Anthropic says it has early lab evidence for four of these. Four. Including a new family of enzymes that cut DNA, which it's named FRIDGE. But it also says some of the rest will be wrong, and some may already be known. And it's putting up to a hundred million dollars in grants to have outside labs test them. Each grant is a hundred and twenty thousand dollars in cash, plus a hundred thousand in Claude credits. And the grantees have to publish what they find within six months. Failures included.
+
+That last rule's the one to watch. A company that publishes a pile of unproven hypotheses, and pays strangers to report back when they don't pan out, is asking to be checked. Which is the day's theme again.
+
+But until those tests come in, treat it as a list of leads. Not discoveries. All of it's Anthropic's own account. Same company, by the way, had an enzyme claim in September that at least one outlet said wasn't independently confirmed.
+
+Last story, and it's the money. Micron reported its latest quarter on Thursday. Micron makes memory chips. And AI data centers eat memory.
+
+Revenue was sixty-three point six billion dollars. A year earlier, it was thirteen point six billion. So, about four and a half times. In one year. Profit, under standard accounting, was forty-seven billion. And the gross margin, the share left after the direct cost of making the chips, was eighty-seven percent. For a company that sells memory. That used to be a commodity business.
+
+It guided the next quarter to sixty-eight billion. Its board added thirty-six billion to the buyback authorization. But no shares were actually bought back this quarter, so that's permission, not spending.
+
+One honest gap. Micron's release doesn't break out the special stacked memory that sits next to AI chips. So the exact AI share isn't there. Two data center units each brought in about twenty-one billion. Adding them up would be my math, not theirs.
+
+And in Texas, the Korea Times reports Samsung is raising its planned investment there to a hundred and thirty-three billion dollars. Three more chip plants. I haven't seen Samsung's own release, and the breakdown's shaky. So I'll just say, reported.
+
+So where does that leave us? The money's moving faster than the rules. Courts, regulators and the labs themselves are all trying to work out who inspects what. Nobody's settled it. And the next few weeks, a hearing, a judge's signature, the first lab results, will tell us a lot.
+
+That's the Artificial Record. The AI industry, on the record. Full edition, with every source linked, at artificialrecord.com.
