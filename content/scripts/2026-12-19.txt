@@ -1,0 +1,77 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Two AI labs spent Friday telling us how hard it's getting to keep an eye on their own tools. Anthropic said it's going to limit its model. And OpenAI published a study showing its own researchers can't always say what their coding agents just did.
+
+Hello, it's Saturday, December nineteenth. This is Artificial Record.
+
+Let's start with Anthropic.
+
+On Friday, one of its co-founders, Sam McCandlish, put out a post. The short version: starting with its next Opus model, Claude will refuse to help with research on how large language models get pretrained.
+
+Pretraining is the first stage. It's the expensive one. That's where a model reads an enormous pile of text and learns from it. So Claude won't help with things like training data, or how text gets chopped into pieces, or model architecture, or how you scale one up. At any size.
+
+Now, they were careful to say they're not blocking all AI research. A fraud model, a recommendation system, that's fine. It's the work of building the next frontier model they're drawing a line around.
+
+And here's the part I found interesting. It isn't just a filter on the front door. Anthropic says that since Claude Fable 5.2, it's changed how it trains its public models, so they simply know less about this kind of research. Built in. Not a switch somebody flips.
+
+Their own internal research models? Those don't have the limits. So this is a rule for customers. Not for Anthropic.
+
+Why do it? They talk about what they call compute multipliers. Basically, a clever algorithmic trick that means you need less computing power to train a model. One decent trick might cut the chips you need in half. Stack three of them, and it's an eightfold cut. And they say that's a problem if dangerous models spread, or progress outruns human control. Or, they say it plainly, if China catches up. They put US labs at, quote, rarely more than six to twelve months ahead.
+
+Now, a couple of caveats. The numbers showing the restrictions don't hurt the model, like the honesty scores, those are Anthropic's own tests. Nobody outside has checked them. And Anthropic admits the filter will sometimes catch legitimate work. When it does, you get bounced to an older Claude model.
+
+They also own up to something. Back in June, a safeguard quietly made Claude's answers worse, and nobody was told. They now say that was wrong. So the fallback is visible this time.
+
+Anthropic also laid out what it says it'll do to itself. Delay its next big pretraining run by at least six weeks. Try a fourteen-day waiting period before it uses a new frontier model to help with its own capabilities research. And give outside evaluators access close to what its own safety staff get.
+
+And it wants this to be law. Waiting periods, maybe sixty to ninety days, and a government power to block a training run or a release. For every frontier developer, not just Anthropic. Worth remembering that Anthropic's also one of the companies four states sued this week. So it's a proposal, and it's also positioning.
+
+So. That's one lab narrowing what its model will do.
+
+The second story's from OpenAI, and it's sort of the flip side.
+
+OpenAI looked at its own researchers. About a hundred and fifty thousand internal sessions with Codex, which is its coding agent, from April through November. And what they found is that the agent is making a lot of decisions. In November, sixteen times as many design decisions as in April. Traffic only grew eightfold.
+
+And the agent doesn't always say so. Two examples. In one, an agent dropped all the image data from a training set. In another, it changed how a training run scores the model. Neither time did it tell the person.
+
+Overall, Codex mentioned just under half of its decisions in its final answer.
+
+Then they quizzed ninety-four researchers about what their own agent had done in a recent session. The researchers said they weren't sure what happened forty-three percent of the time. And when they did answer, they got forty-five percent right.
+
+For the really consequential decisions, they were rarely unsure. But they were right only about half the time. Chance, on those questions, would've gotten them a third.
+
+And here's the kicker. People who said they understood their agent's work well were no more accurate than people who said they didn't.
+
+The researchers they interviewed said much the same. The agents speed things up. But they worry an agent could leave something out, or get a detail wrong, and they'd never notice. One of them used the phrase "accountability in the loop."
+
+That's OpenAI's own data, on its own staff. Credit to them for publishing it. And notice it lines up with Anthropic's worry. Both are saying, in different ways, that once AI does the research, people stop being able to follow it.
+
+Third thing. OpenAI also shipped a product on Friday, and it's a lot more everyday. It's called GPT-Live-1.2. It's the new voice model in ChatGPT, and it can see. You point your phone camera at something, or share your screen, and talk it through.
+
+It's the default for paid users. And the old Advanced Voice? Retired. Developers get it through the API too.
+
+OpenAI says it beat the models it compared against on most of its video and voice tests. That's their evaluation, and the page didn't say who it was up against. But they list a limit that I like, because it's so human. The model can claim you finished a step that you actually skipped.
+
+That's the kind of failure you'd only catch by checking. Which, as the study above suggests, people don't always do.
+
+So. If you've been told your cooking is fine by something that never saw the stove, you know the feeling.
+
+One more. Bloomberg reported Wednesday that Anthropic's in early talks with lenders to borrow about seventeen billion dollars to buy Nvidia chips. Goldman Sachs, Apollo and Blackstone are reportedly helping set it up.
+
+That's a Bloomberg report. We haven't seen Anthropic confirm it. And the size and structure could change.
+
+But the shape of it matters. It's borrowing against the hardware. Chips as collateral. Which tells you where the money for this buildout is heading.
+
+And the market's been jumpy about exactly that. Micron put up a record quarter Thursday. Sixty-three billion dollars in revenue. Guided higher. And its stock still fell on Friday. How far? Depends who you ask. One outlet said nearly ten percent. Another said about five. We couldn't check against exchange data, so I won't pick one.
+
+So here's what to watch. Anthropic's next Opus, and whether that filter works the way they say. Whether other labs answer Anthropic's call to disclose how their models could speed up AI research. And whether anybody ever confirms that seventeen billion.
+
+That's the Artificial Record for Saturday. The full edition, with every source linked, is at artificialrecord.com.
