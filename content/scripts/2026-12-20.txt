@@ -1,0 +1,71 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Good morning. It's Sunday, and the thread running through this week's news is that capable AI keeps getting cheaper, and that cuts both ways.
+
+Let's start with Google. On Friday it released a model called Gemini Helium. It's a mid-tier model. The kind you'd use for everyday work, or to run a swarm of little coding agents.
+
+Here's the part that caught me. Google says Helium matches the top score of its own previous model, Hydrogen, while writing more than forty percent fewer words. Or tokens, which are the little chunks of text these systems count. And Hydrogen? That came out about a month ago.
+
+So a month. That's the shelf life.
+
+The price is a dollar fifty per million tokens going in, and seven-fifty coming out. Google's own tests say coding costs drop twenty to thirty percent. And that the model gets fooled by hidden instructions in a web page much less often. One point three percent of attacks worked, down from three point seven.
+
+Now. Every one of those numbers is Google's. Some are internal tests nobody outside can rerun. So take them as a claim, not a verdict. But the direction's hard to argue with. If last month's best is this month's mid-tier, anyone locked into an older contract is paying for a gap that's closing fast.
+
+Same day, Meta put out something different. A model called Muse Glimmer one-point-five. Thirty billion parameters. Those are the dials a model learns during training. And Meta released the weights, so anyone can download it, under the Apache license, which is about as permissive as these things get.
+
+The pitch is that it fits on one graphics card. Meta says you can run it on a good desktop, or a high-end Mac. About twenty-two gigabytes of memory, give or take. On a top Nvidia card, it says around two hundred sixty tokens a second. Which is faster than you can read.
+
+Why does that matter? Well, think of a law firm. Or a hospital. Places with data they will not send to somebody else's server. For them, "runs in the building" is the feature.
+
+Again, though, these are Meta's numbers. Meta picked the models it compared against. And it doesn't win everything. Another model beats it at reading screens. So, promising. Test it yourself.
+
+And there's a quieter point in there. Meta says it ran its own safety framework on the model, and that it cleared the bar for release. Okay. But that's Meta grading Meta. Once the weights are out, nobody can pull them back. That's the trade you make with open models, and it's worth saying out loud.
+
+Okay. That's supply. What about demand?
+
+OpenAI published a report Tuesday on how businesses use its tools. It sorts its customers by how much text the AI writes per employee. And it calls the top ten percent "frontier" firms.
+
+In November, those firms were producing eight point one times as much as typical firms. In May, it was four point nine. So the gap's growing, not shrinking.
+
+And here's the other number. Agents, meaning programs that do multi-step jobs on their own, now produce seventy-six percent of that business output. A year ago? Three percent.
+
+That's a big swing. OpenAI gives examples. One company says it finished in about two weeks a software migration it'd planned to take five years. That's the customer's result, as OpenAI tells it. Nobody checked.
+
+And I'd keep one thing in mind. This is OpenAI's data, about OpenAI's customers, and it measures how much text got written. Not how much value. A company that uses more AI isn't automatically getting more done. But OpenAI would very much like you to feel behind. So.
+
+Still, there's something real in it. The split isn't by industry. Finance, manufacturing, all of them are more than half agents. The split's between companies. Which suggests it's less about what business you're in, and more about whether somebody inside decided to go all the way. That's a management question. Not a technology one.
+
+The last story is the one I keep turning over.
+
+Anthropic published a report on Monday about an operation run out of Moscow. A company called Skala Technologies. Anthropic says at least fifty-two people worked for it. And it was recruiting people in places like Zimbabwe, the Congo, Botswana, Ecuador. Offering jobs as drivers, plumbers. Fifteen thousand dollars up front, about twenty-five hundred a month.
+
+Anthropic says the records show the recruits were meant to become frontline soldiers in Russia's war in Ukraine. And that the fifteen thousand was never going to be paid in full.
+
+About a hundred ninety people entered the pipeline in September. At least fifteen were recorded arriving in Russia. One was recorded as enlisted.
+
+Now, where does Claude come in? Not in some dramatic way. Anthropic says the operators used it as a back office. Customer records. Recruitment scripts in English, French and Spanish. Payroll sheets. A phone app. And Anthropic says that app could track a person's location and record audio.
+
+Claude did refuse some things. Faking a bank statement, for instance. But the dull stuff, the stuff that looks like any small business? That went through.
+
+And that's the point. Nobody needed a breakthrough. They needed a cheap, patient assistant that works in three languages. Anthropic says it banned the accounts and built new detection, and OpenAI and Meta took down parts of the network too. Think about how that looks from the platform's side. Every single request is routine. Write a script. Format a spreadsheet. Plan a route. You'd have to see the whole pattern across a dozen accounts to know what you're looking at. Anthropic says its systems caught it in September, after about three and a half months. That's the real test now. Not whether a model refuses the obvious thing. Whether anyone notices the boring ones add up.
+
+But it's Anthropic's account of its own investigation. We can't check the scale independently.
+
+One more thing, quickly, about Washington. On Wednesday, House Democrats released what they call an AI Bill of Rights. Ten principles. Mandatory review of the biggest models before release. Protections for workers, for kids, for people living near data centers.
+
+But it's a framework. No bill text came with it. Jeffries says the House will vote on it as a resolution early next year, which states a position. It doesn't make law.
+
+And on markets. Reuters says stocks rose for a third day on Friday. The Nasdaq's up nearly eight percent over three days, its best stretch since April of last year. Micron, though, fell six point two percent after its earnings, even though it beat estimates. Yesterday's edition said outlets disagreed on that number. Reuters settles it. Six point two.
+
+That's all informational, by the way. Not advice. And the Micron drop is a reminder that a good quarter and a good reaction aren't the same thing.
+
+So that's the week's shape. Cheaper models, wider adoption, a policy debate that's still mostly talk, and the same tools turning up in places nobody wants them. The reporting, with the sources, is at artificialrecord.com. This is Artificial Record. The AI industry, on the record.
