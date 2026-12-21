@@ -1,0 +1,73 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Monday. Here's the thread today. The newest AI is being handed out carefully, and everything around it is scrambling to keep up. The chips, the power, the encryption, even the merger rules.
+
+Let's start with OpenAI.
+
+This morning the company announced something called Voyager. It's an early-access program. Companies and research groups get to use capabilities that aren't out in the public product yet. And the first model in it is called GPT-Ada. Named for Ada Lovelace.
+
+Now, here's the part I find interesting. It's not just that access is limited. It's why. OpenAI published a safety document for the model, and it rates GPT-Ada "Critical" for cybersecurity. That's the highest level on OpenAI's own scale. For biology and chemistry, and for the model's ability to speed up AI research itself, it's one notch down. "High."
+
+And OpenAI says that's why it's invitation-only. Vetted companies. Special terms. Eligibility checks. Fewer chances for somebody to jailbreak it, or copy it.
+
+So. What can it do? Well, that's OpenAI's account, and I want to be clear about that. Almost every number in the announcement is theirs, or their partners'.
+
+They say it designed a processor core, a real open chip design, and ninety percent of its designs passed their three tests. They say the passing ones ran about five times faster than a reference design. Earlier models managed about two times.
+
+They say one engineer, typing about two thousand words across a couple of days, got a team of agents to build a JavaScript engine. Over three hundred seventy-five thousand lines of code. Seventy agents working at once.
+
+And there's one cost claim with an outside name on it. OpenAI says SemiAnalysis, an independent research firm, estimated that a hundred-million-dollar hardware bill for serving one big open model could drop to as little as twenty-eight million. Depending on the speed you want. But that's OpenAI describing someone else's estimate. So hold it loosely.
+
+The safety card does have some outside testers in it. The UK's AI Security Institute. A firm called Irregular. Epoch AI, a research group. And the picture's mixed, which is sort of reassuring. On one hacking test, Irregular found gains but no wins on its hardest challenges. On biology, the model barely cleared one of four top-level tests. Point six zero one, against a bar of point six zero.
+
+Barely.
+
+One more detail from that card, since it's easy to skip. OpenAI says the access terms go beyond its normal usage policies. So this isn't just a waitlist. It's a different contract. And the company says it'll adjust the safeguards as it learns from partners. Which is a polite way of saying it doesn't fully know yet how this goes.
+
+There's also a physics angle. In a separate post, OpenAI says physicists used GPT-Ada on two long-running problems. One about how the universe expands, one about simulating particle physics on a grid. Both are preprints. Nobody's peer reviewed them. And the post names no outside checker. So that one's a claim, not a result. Yet.
+
+So that's story one. A lab calling its own model Critical for hacking, and then narrowing the door. Which is, honestly, the framework doing what it said it would do. Whether the door's narrow enough is a different question.
+
+And that leads into story two. Because on Friday, Microsoft moved a deadline.
+
+Microsoft's been planning a move to what's called post-quantum encryption. That's encryption designed to survive a future quantum computer. The target had been twenty twenty-nine. Now it's the end of twenty twenty-seven. Two years sooner.
+
+And the reason's the interesting bit. Mark Russinovich, who runs technology for Azure, wrote that frontier AI labs have found AI can discover new attacks on the math underneath encryption. So the worry isn't only quantum computers anymore. It's that AI might find a crack in today's methods.
+
+Now. Here's my caution. The post doesn't say what was found. How serious. Whether it's a real attack or a research result. We're taking Microsoft's word on its own reasoning, and nobody's shown us the underlying findings.
+
+What's concrete is the plan. Run old and new encryption side by side. Take inventory of where you use cryptography. Patch fast. And Microsoft says Amazon, Anthropic, Apple, Google, OpenAI and others signed on to a joint statement backing faster adoption. A roadmap's due in late January.
+
+If you run anything with data that has to stay secret for years, this is your cue. The first step costs almost nothing. Just make the list.
+
+Okay. Story three. Power.
+
+Last Wednesday, Louisiana regulators voted four to one to approve a sixteen-billion-dollar plan. Seven new gas plants. About five point three gigawatts. That's roughly five big nuclear reactors' worth of electricity. And it's all for one customer. Meta's data center campus.
+
+Utility Dive says that would grow the utility's fleet by about half. By half. For one campus.
+
+The contract's the interesting part. Meta signed for twenty years, with a minimum payment whether it uses the power or not. Meta's also putting in more than four billion for lines and substations. Commission staff figured ratepayers come out about four hundred eighty million dollars ahead, even in a bad case.
+
+But the one commissioner who voted no, Davante Lewis, wasn't buying it. He said the minimum payments fall about thirty-one million short. And that if the deal ends after twenty years, there's nearly four billion in stranded cost. He also said the process skipped a judge's recommendation and competitive bidding.
+
+Same day, Texas approved air permits for a two-point-seven-gigawatt gas plant from Chevron and a partner, out in the Permian Basin. Bloomberg Government reported it. Secondary reports tie it to a Microsoft data center. I couldn't confirm that on Bloomberg's own page, so I'll say it's reported.
+
+So two states, same week. Gas turbines parked next to AI demand. And the same argument in both. Who pays if the customer leaves?
+
+One more, quickly. Last Wednesday the FTC and the Justice Department put out guidance on what are called reverse acquihires. That's when a big company hires a startup's team and licenses its technology, without actually buying the company. The agencies say that can still require a merger filing. The release names no companies, and it doesn't say the word AI. So I'm not going to tell you which deals they mean. We don't know.
+
+But if you're a startup getting that kind of offer, ask a lawyer about the filing before you sign.
+
+So that's the day. A model that's too capable to hand out freely. An encryption deadline pulled in. Power plants approved at a scale that's hard to picture. And rules being rewritten to catch deals that already happened.
+
+I'm not going to tell you what markets did today. I couldn't verify a close, and I'd rather say that than guess.
+
+That's the Artificial Record for Monday. Full edition, with every source linked, is at artificialrecord.com.
