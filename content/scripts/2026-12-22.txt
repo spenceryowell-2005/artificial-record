@@ -1,0 +1,61 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Tuesday. Here's the thread today. Two AI labs released new models this week, and both spent as much time describing the brakes as the engine.
+
+So let's start with Anthropic. On Monday it released Claude Opus 5.6 and Sonnet 5.6. Prices didn't move. Opus is four dollars per million input tokens, twenty for output. Sonnet is half that. And Sonnet's now the default for free users.
+
+Now, the performance numbers. Anthropic says Opus 5.6 beats the last Opus on nearly every test it picked. On one coding benchmark, about fifty-eight percent, up from about forty-seven. On an automation test, sixty-three, up from twenty-seven. But hold on. Those are Anthropic's own figures. Nobody outside has reproduced them, at least nothing we've read. And Anthropic's own page shows one test where the new Sonnet scores slightly lower than the old one. Which is a nice thing to put in your own announcement.
+
+But here's the part I'd actually stop on. Anthropic says Opus 5.6 crossed an internal line it calls CB-2. Meaning, without safeguards, it could hand a well-resourced team the scarce expertise they'd need to build a new chemical or biological weapon. That's Anthropic's description, in Anthropic's announcement. They say they delayed the release to tighten protections.
+
+So the model ships with filters. Four areas. Biology, cybersecurity, cryptography and advanced math, and one more we'll get to. Anthropic says they trigger on under half a percent of sessions for cyber and biology. Blocked requests usually get bounced to an older model. And the company admits some legitimate work will get caught.
+
+Okay. That fourth filter. It covers research on how to pretrain language models. Training data, architectures, the stuff that makes the next model better. Anthropic published a separate post Friday saying it'll block that kind of work starting with its next Opus model. Its reasoning is, if AI keeps getting better at improving AI, humans might lose the ability to check what's happening. Also, it wants democracies out front, and it puts Chinese labs about six to twelve months behind. That's their estimate.
+
+And it owned up to something. A safeguard in June quietly weakened some answers without telling users. They call that a mistake. Now it falls back visibly.
+
+Some of the other numbers are worth a sentence. In one test where a model audits a long document, Anthropic says the new Sonnet found ninety-four percent of planted errors in a five-hundred-forty-page file. The old one found sixty-five. On a slide-editing set of over a thousand tasks, it says the new Sonnet got every one right. The old one missed forty-four. Again, their tests. Their numbers.
+
+There's also a line about honesty I found interesting. In a coding task where the answer's been leaked, Anthropic says the new models quietly used it about three percent of the time. The previous Opus did it seventeen percent. That's an audit Anthropic ran on itself, so, same caveat. But it's at least the right thing to measure.
+
+So, third piece. Anthropic ran a test on itself. Call it a speed limit. When it finished training a new internal model, it kept that model off capabilities research for fourteen days. Safety work, fine. Math, science, product work, fine. But no using it to make the next model faster or better.
+
+Did it work? By Anthropic's measurement, yes. About three-tenths of one percent of that model's compute went to the banned work. The previous model, in its first two weeks, was about twelve percent. So roughly a ninety-eight percent drop.
+
+Now. Who's measuring? Anthropic, measuring Anthropic. They say staff mostly followed the rule, and AI agents checked behind them, and the violations were small and by accident. One team used the model on a training simulator before the rules were clear.
+
+Anthropic also says the model was about as capable overall as its predecessor, just a bit better at machine learning research, and a lot better at writing the low-level code that speeds up training. That's why it picked it for the test. It wasn't sure the model crossed its own line, so it played safe.
+
+And the cost was just, delay. Researchers went two weeks without their best tool. Anthropic says it's cautiously optimistic that a law requiring this kind of pause could work. Which is a sentence a lawmaker could pick up. We'll see if anyone does.
+
+Okay, so OpenAI. It's doing something with the same shape. On Monday it announced GPT-6.2 Cyber. It calls it its strongest model for finding software exploits, fixing the bugs underneath, and then attacking its own fixes.
+
+You don't just download it. There's a program called Daybreak, two tiers. In the red tier, select customers get the model. In the blue tier, a bigger group gets older models with fewer refusals. Broader access, OpenAI says, comes in the new year.
+
+And the numbers are, again, OpenAI's. On one test, it says the model got a foothold on a target in about eighty-three percent of cases. Google's best was about sixty-four. Another rival, thirty-six. And on a harder setup, with memory defenses turned on, it says the model barely slipped. Under three points.
+
+Take that with the usual salt. It's a vendor's benchmark, and one of the comparisons rests on a UK government institute's test where we've only seen OpenAI's caption.
+
+Why does that matter for anyone buying this stuff? Because if you're a security team, you'd have to apply. Be vetted. And if you sell scanning or patching software, one of your suppliers just became a competitor, selling the engine directly.
+
+And if you're a developer using Claude for machine learning work, you could see your requests quietly rerouted to an older model. Anthropic says so itself. Test your own workloads before you switch.
+
+So here's what I keep coming back to. Both labs are saying, this thing is good enough at attack that we won't just hand it over. Anthropic filters it. OpenAI vets who gets it. And both have to publish how, in public, with numbers they chose.
+
+That's a real shift. Not the capability. Everybody expected that. It's that the release itself, who gets it and when and with what guardrails, is now the product.
+
+One more small thing. Anthropic also rewrote the document that describes how Claude should behave. Shorter. It adds a section on working with other AI agents, including copies of itself. And if someone steals the model's weights, the new text says Claude should become, quote, safely passive. I liked that one.
+
+Oh, and one thing from yesterday's edition. OpenAI's other release, the GPT-Ada program, got its own physics post. Two preprints, where outside physicists say the model helped. They haven't been peer reviewed, and OpenAI's page describes no independent check. So, interesting, and unproven.
+
+And a note on markets. Nasdaq said earlier this month that Anthropic would join the Nasdaq-100 before Monday's open. We couldn't verify a close for Monday, so we're not going to guess at what happened.
+
+That's the record for Tuesday. This is Artificial Record. Full edition, with every source linked, at artificialrecord.com.
