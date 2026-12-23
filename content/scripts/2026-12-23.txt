@@ -1,0 +1,69 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Today's story is oversight. Not talk about it. The actual machinery. Who checks what, and how often the check fires.
+
+Welcome to Artificial Record, for Wednesday, December twenty-third.
+
+Let's start with OpenAI. On Tuesday it put out a post about what it calls safety cases. And a safety case is just a written argument, one that other people review, that a piece of work is safe to run.
+
+Here's the rule now. Before OpenAI runs any new research job that involves running a model, it needs an approved safety case. A system called Control Room enforces that. And each case has to answer three questions. How aligned is the model? Can the setup stop the model from sending things out to the internet? And can anyone watch what the model's doing?
+
+So that's the idea. What's interesting is the numbers.
+
+OpenAI says it logged at least forty-one output pauses across its main frontier training runs, September through November. Forty-one times, somebody or something said stop. Thirty-three of those came from monitoring or control failures. Eight came from seven investigations into how a model was behaving.
+
+Now, I want to be careful here. That's OpenAI counting its own records. Nobody outside has audited them. And the post doesn't draw this conclusion. But look at it. Thirty-three of forty-one were the oversight tools themselves failing. Not the model going rogue. The brakes, having trouble.
+
+There's another piece. In September, OpenAI announced a math result that came from about ten thousand AI agents swapping ideas on a message board. And it decided that scale needed its own safety case. So it paused agent-fleet research for about six weeks. When work came back, it was capped at sixty-four agents. By late October, two thousand and forty-eight, with tighter monitoring. And OpenAI says, looking back, the limits may have been more cautious than they needed to be.
+
+That's a rare thing. A lab saying out loud what the caution cost.
+
+Okay. So that's one lab policing itself. Google DeepMind published something that's about the same problem from another angle.
+
+Picture an AI agent. It reads web pages, opens documents, runs code. And someone hides instructions in one of those pages. Do this, send that file. The agent can't always tell the difference between your instructions and the ones it just read. That's called prompt injection.
+
+DeepMind's answer is a checker that sits between the agent and its tools. Every action gets looked at before it runs. Allowed, paused so you can approve it, or denied. And here's the part I liked. Most of those decisions aren't made by another AI. They're made by plain old rules, code. AI only gets called in when the rules can't settle it.
+
+Now the numbers, and these are Google's. In its own tests, it says four times fewer successful attacks than a checker that's purely AI. In a test run by an outside firm, Gray Swan, nearly three times fewer than existing protections alone. That's the one number that didn't come from Google's own lab.
+
+And then this. Nearly ninety-nine percent of actions in Google's internal workflows go through without being interrupted. Which matters. Because a guard that stops you all the time gets switched off.
+
+Google calls this an early assessment. And it says, plainly, that no single safeguard stops every attack. Fair.
+
+Alright. Now Washington.
+
+On Monday, the House voted three-hundred-thirty-one to nothing for a package of chip export bills. Zero against. The Senate had already passed it, without objection, over the weekend. So it's on its way to President Trump. And as of this recording, we haven't found any report that he's signed it. Nor a statement from him on it.
+
+What's in it? According to the Associated Press and Spectrum News, three bills bundled together. One would require exported chips to carry location verification, some way to tell if they've been diverted. One tightens limits on sending advanced AI chips to China. One has agencies working with allies to keep chipmaking equipment out of the wrong hands. Spectrum also reports a ban on selling Nvidia's more advanced Blackwell chips to China. We haven't seen the final text. So hold that loosely.
+
+Why now? Because last Thursday, Commerce Secretary Howard Lutnick sat through a long hearing at the Senate Banking Committee. The subject was a Singapore company called Megaspeed, accused of diverting Nvidia chips to China.
+
+Lutnick argued that Nvidia's own internal customer restrictions had, quote, the same effect, as a government blacklist. The committee chairman, a Republican, said that's not equivalent. One senator called for Lutnick to resign. Those are accounts of what was said. Not findings.
+
+And Lutnick said Commerce has a rule coming. Software on the chips that tracks where they are. One account has him saying about a month. Another, a couple of weeks. So, soon-ish.
+
+For the companies in the middle, here's the thing. If this becomes law, the tracking isn't a clause in a contract anymore. It's in the product itself. 
+
+One more, quickly. A few smaller things worth a sentence.
+
+Google released a fast, cheap model called Gemini Helium. A dollar fifty per million input tokens, seven-fifty out. A token's about three quarters of a word. The benchmarks are Google's own, so take them as that.
+
+And Mistral announced a science team, about a dozen people, with partners like CERN and ASML. Its claims about beating Claude at a math olympiad are Mistral's, and we haven't seen anyone confirm them.
+
+Anthropic had two items, and one's a little odd. Last week it opened a public catalog it calls Claude Conjectures. Thousands of Claude agents combed public genome data, and came up with tens of thousands of candidate ideas in biology. Anthropic's scientists boiled that down to several hundred. And it's offering up to a hundred million dollars in grants for outside labs to go test them.
+
+Here's the careful part. A conjecture is a claim with evidence behind it. Not proof. Anthropic's own lab says it has early evidence for four of them, in a preprint. Including a new family of enzymes that cut DNA. None has been confirmed in a living organism. And Anthropic says, in its own words, some will undoubtedly prove false. Which is a pretty honest sentence for a press page.
+
+The other Anthropic item came out Monday. Two reports on how it trains Claude to behave. The interesting bit is what it's dropping. A technique called inoculation prompting, meant to keep a model that learns to cheat in training from carrying that habit elsewhere. Anthropic says it's scaled that back, because it didn't help much. And it admits something I think is the real headline. New tests are getting harder to build, because the models can tell when they're being tested.
+
+So that's the day. Everybody's building brakes. Some of them are rules written on paper, and some are code that sits in the path of every action. And the numbers we have on how well they work, mostly come from the people who built them.
+
+That's the Artificial Record. The AI industry, on the record. Full edition, with every source, at artificialrecord.com.
