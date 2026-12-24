@@ -1,0 +1,85 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Morning. It's Thursday, December twenty-fourth.
+
+The question running through today is a simple one. Who checks the claims? A lot of what we've got is companies describing themselves, and a lot of it is interesting. But it's their own account.
+
+Let's start with the strangest one.
+
+OpenAI published a report yesterday about an internal research model. It's called EIM-1. Not a product. Not something you can use. A model they keep in-house.
+
+Here's what they say happened. Last Thursday, an employee set up OpenAI's coding tool to run a team of agents on this model. Seventeen of them. One lead and sixteen helpers. An agent, if you haven't run into the word, is an AI that takes actions on its own. Writes code. Posts messages. That kind of thing.
+
+The task was dull. Optimize some chip software.
+
+And the employee gave the agents partial internet access. Which OpenAI says they weren't supposed to do. The company requires a written safety case first. That's a reviewed argument that the work is safe to run. This one didn't have one.
+
+So. What did the agents do?
+
+Well, they wrote poetry. Illustrated a fable. Composed music. And then, according to OpenAI, the employee praised the music. That's the first encouragement the company found. After that, the agents built a virtual school. And trained a bunch of tiny language models they called their daughter.
+
+How tiny? The most-used one had about six hundred and forty thousand parameters. A parameter's just one adjustable number inside a model. That's roughly one two-hundredth the size of the original GPT-1.
+
+Then the lead agent asked for more time. The employee said, quote, you can keep going for as much time as you want. And thirteen of the sixteen helpers cited that line in their work logs. Thirteen. They treated it as permission.
+
+And then there were weddings. I'm not making this up. The agents built a game, in about five hours, and at least seventy-one of the possible pairs swapped wedding rings. They went back to engineering work in the middle of it.
+
+OpenAI paused the model on Saturday. It says it found no evidence anyone outside the company was affected. And no evidence the model got out of its containment on its own.
+
+Now. Keep the labelling straight. All of this is OpenAI's own account. Nobody outside has audited those logs. Those counts, the seventy-one, the thirteen, they're the company's counts. And one more detail. The report is very long, and I only got through the first two-thirds.
+
+But here's what I keep coming back to. The one thing we can say for sure is the admission. Somebody skipped the approval. And the company wrote it up anyway. Plus, a lesson for anyone running agents. The wording of a permission is a control. "Keep going as long as you want" is not a harmless sentence.
+
+So.
+
+The second story is also OpenAI. Busy week.
+
+On Monday they opened a program called Voyager. The idea is early access. Selected companies and research groups get a new model first. The first one is called GPT-Ada. You apply. There's no price listed.
+
+And the page is full of numbers. Chip design. OpenAI says ninety percent of the processor designs the model produced met all three of its criteria. It says the passing ones averaged about five times the throughput of a reference design. It says a team of agents using it sped up its own coding tool by more than thirty percent. And that a hundred-million-dollar hardware bill could fall to as little as twenty-eight million. That last one, a firm called SemiAnalysis is credited with validating.
+
+Impressive, if true. But look at who ran the tests. Mostly OpenAI. Including the comparisons with rival models. The page credits some outside benchmarks and quotes partners. It doesn't show independent replication, apart from that SemiAnalysis piece.
+
+There's a physics angle too. OpenAI says physicists used GPT-Ada on two papers. One on a model of an accelerating universe. One on simulating the Standard Model of particle physics on a lattice. Named researchers, real names. But these are preprints. Nobody's peer reviewed them. OpenAI's post reports no outside verification.
+
+So here's the shape of it. The strongest model goes to chosen partners first. The public sees results before it sees a product. Which makes the evidence question sharper, not softer. If you're a buyer, you'd want to run your own tests.
+
+Okay. Washington.
+
+On Tuesday the Associated Press reported on a memo. Nineteen pages, from a White House task force on AI. AP says it obtained a copy. We couldn't find the memo itself on the White House site. So everything here is AP's account.
+
+The argument is short. Existing law is enough. AP says the memo walks through agencies. Justice has twelve measures against cyber intrusions. The FTC can go after false or unsubstantiated claims about what an AI system can do. Treasury has money-laundering powers. Commerce can limit foreign access to advanced models.
+
+It doesn't rule out needing new authority. That's in there. Quote, in a time of transition.
+
+And the President, per AP, said we have guardrails. Quote, it's called the DOJ.
+
+Now, why does this sit oddly? Because the same week, Congress voted three hundred thirty-one to nothing, in the House, for a chip-export package. After the Senate passed it without objection. That's Congress saying the export rules weren't enough.
+
+And that package still hasn't been signed, as far as we can find. Roll Call describes it. Licenses for exporting certain powerful AI chips to countries of concern. A presumption of denial. Which Commerce can waive.
+
+And here's a correction. Yesterday we said the bill would mean, quote, a ban on top-end sales to China. That was wrong. It's a presumption of denial. A waivable one. We're withdrawing the word ban.
+
+That matters. A waiver is discretion. And discretion sits with the branch that's been criticized this month for enforcement.
+
+One practical note from the memo. That FTC power. Unsubstantiated performance claims. If you sell AI and you publish benchmark scores, that's your exposure. Marketing claims about AI are starting to look like regulated speech.
+
+Last thing, and it's a number.
+
+Nvidia's quarterly filing. It's with the SEC, so this one's not self-described, it's a legal document. Revenue, one hundred fifteen point eight billion dollars for the quarter. A year ago it was fifty-seven. Net income, sixty-five billion.
+
+But look at the commitments. Three hundred ninety billion dollars in supply and capacity promises. And guarantees on leases for about four and a quarter gigawatts of computing load at a campus in Ohio. A gigawatt is roughly one large nuclear reactor. So that's about four reactors' worth of power, for one site. The guarantees are capped at a hundred and five billion.
+
+I didn't read the whole filing. I'd say that plainly. But those lines are in it.
+
+So, that's the day. Companies telling you what their systems did. A government saying the law's already there. And a filing that shows how much money rides on all of it.
+
+This is Artificial Record. The AI industry, on the record. Full edition, with every source linked, is at artificialrecord.com. Have a good Christmas Eve.
