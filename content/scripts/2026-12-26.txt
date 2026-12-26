@@ -1,0 +1,75 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Morning. It's Saturday, December twenty-sixth, and this is Artificial Record.
+
+The theme this week is limits. Not the dramatic kind. The paperwork kind. Power contracts, state laws, rules the labs write for themselves. The AI industry is running into walls, and people are starting to write the walls down.
+
+Let's start with electricity. Because that's where the walls are hardest.
+
+On December twenty-first, a power company called Vistra put out a release, and filed it with the S-E-C. It says Amazon has signed a twenty-year deal for the power from Vistra's Beaver Valley nuclear plant in Pennsylvania. Nearly nineteen hundred megawatts.
+
+Now, a megawatt doesn't mean much to most of us. So. Think of one big nuclear reactor as about a thousand megawatts. So this is a couple of reactors' worth. For twenty years.
+
+And here's the thing. This isn't a new plant. It's power that already exists. Amazon isn't building anything here. It's locking up supply that was already on the grid, for two decades. The release doesn't say what Amazon's paying. Doesn't give a start date either.
+
+There's a second piece. Vistra, Amazon, and a reactor company called X-energy say they'll pursue a possible new plant at the same site. Twelve small reactors. Nine hundred and sixty megawatts. Amazon would fund the development. If it passes a feasibility check, Amazon would then sign to buy the output. But that's a study. Not a construction schedule. The release gives no date for either step.
+
+So that's one wall. Supply. And the answer, at least for the biggest buyers, is to sign for it years ahead.
+
+The second wall is on the other side of the meter.
+
+On Christmas Eve, New York's governor, Kathy Hochul, announced she'd signed a data center law. Her office calls it the strongest in the nation. I'd say that's her office talking. But the details are real, and they're interesting.
+
+If a data center draws twenty megawatts or more, it has to get seventy percent of its power from renewables by twenty-forty. It also loses the state sales-tax break. And it loses discounted hydropower from the state power authority.
+
+Go up to thirty-six megawatts, and the rules get heavier. Public notice. At least two public hearings in every host community. A binding agreement with the community before the state will issue environmental permits.
+
+And then the number everyone's going to quote. Hyperscale data centers have to pay at least one million dollars per megawatt into a community fund. So a hundred-megawatt campus owes a hundred million. At least.
+
+Hochul put it simply. These companies, she said, will have to pay their own electric bills.
+
+One more wrinkle. The law also extends the pause on new permits that she started by executive order in July. Her office says the pause runs six months after a state environmental review finishes. The local ABC station says it runs through twenty-twenty-seven. Those aren't quite the same thing, and I haven't seen the bill text. So treat the end date as approximate.
+
+Okay. Two walls. Supply, and the price of building. Now the third one. And this one's different, because the people asking for it are the ones it would apply to.
+
+OpenAI wants a federal agency. They said so on December fifteenth, in a post on their global affairs page. FedScoop reported it. The agency would set limits on what the most powerful AI systems can do. It could inspect how they're built. And a developer that couldn't meet the safety standards would have to fix the problem before going ahead.
+
+Then on the twenty-third, Sam Altman posted on X to push it again. According to SiliconANGLE, he said the agency should have what he called a dual mandate. Protect people from serious harm. And keep the technology widely available. He even said that eventually the agency would need to limit how smart AI gets compared to people.
+
+I couldn't open the post myself, so that's the reporting, not the text.
+
+What I'd flag is the gap. OpenAI hasn't said which capabilities would trigger a review. Or what it'd cost. Or what the penalties would be. And only Congress can create an agency. I haven't found a bill.
+
+But here's why it's not just talk. Two labs published what self-restraint actually costs them. This week.
+
+OpenAI, on the twenty-second, described its safety-case process. Every research job that runs a model now needs an approved written argument that it's safe to run. And they admitted something. Back in September they paused big experiments with fleets of agents, for about six weeks. They now say that may have been more conservative than strictly necessary.
+
+And Anthropic, on the twenty-first, reported on what it calls a speed limit. After it finished training a model, it had a fourteen-day wait. During those two weeks, the model could be used for safety work. Not for making the next model better.
+
+Anthropic says the share of that model's use that went to capabilities research was about point-three percent. The previous model, in its first two weeks, was about twelve percent. That's Anthropic measuring itself. They call it a proof of concept.
+
+And the cost? The delay. Plenty of researchers went two weeks without the tool that would've sped them up. Which is rather the point. A speed limit that costs nothing isn't a speed limit.
+
+So the labs are saying, here's what brakes look like, and here's what they cost. And the government hasn't said a word back.
+
+One more story, and it's a lighter one.
+
+On December seventeenth, the French lab Mistral released two open models, in preview. Open-weight means the files are public. Anyone can run them. One is called Nano. The other's Flash. Nano is small enough to run on a single Nvidia chip. And Nvidia helped build both. It co-trained them.
+
+Mistral's own numbers say Flash does well for its size and price. Flash costs about twenty-one cents per million input tokens. But, and I like this part, Mistral's own tables show Flash behind Anthropic's and OpenAI's best on several tests. They're not pretending otherwise. And every one of those numbers is Mistral grading Mistral.
+
+One caution on the license. It's free unless you earn substantial revenue from it. Big companies and hosting services need to read the fine print.
+
+A quick one from Google, too. Its model called Helium got an update on the twenty-third. A version for cyber defense, open only to approved accounts. And a few days earlier, Google described a security model called Titanium. It says early testers found more than a hundred previously unknown software flaws in forty-eight hours. Google's claim, from Google's own post. Nobody outside has checked it.
+
+That's the day. A quiet one, because it's a holiday weekend. The chip export bill, by the way, still has no signing report that I can find. Trump said he'll sign it. Nobody's published that he has.
+
+This has been Artificial Record. The full edition, with every source linked, is at artificialrecord dot com.
