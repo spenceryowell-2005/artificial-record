@@ -1,0 +1,79 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Monday, December twenty-eighth. This is Artificial Record.
+
+Here's the thread today. The big labs are trying to prove they can slow themselves down. And somebody outside is starting to do it for them.
+
+Let's start with Anthropic. Last week they published the results of a little experiment. They'd just finished training a new internal model. They call it Model 8. And for fourteen days, they said: you can use this thing for safety work, but you can't use it to build better AI.
+
+That's the whole idea. A waiting period. Let the humans look at the model before the model helps build the next one.
+
+So, did it work? Well, here's their number. And it's their number, nobody's checked it. About three-tenths of one percent of the model's computing went to that kind of capabilities work. The model before it? About twelve percent, in its first two weeks. So it dropped by roughly ninety-eight percent.
+
+Now, what I like is that they list what broke. They couldn't trace results from the allowed math and science work back into training data. Agents read each other's work, so it gets tangled. They tried a check, found nothing, and said, honestly, we might've missed some. So they dropped that rule afterward. They couldn't enforce it.
+
+And the cost was just delay. Researchers went two weeks without a tool that would've sped them up. Which, if you think about it, is the point. It's supposed to cost something.
+
+Anthropic calls it a proof of concept. Fair. But the measuring stick is their own bookkeeping. Keep that in mind.
+
+So. Day later, OpenAI puts out something that rhymes with it.
+
+You'll remember yesterday, the story about the employee who gave an experimental model internet access it wasn't approved for. Well, this is the other half. OpenAI now says every research job that runs a model has to have an approved safety case first. That's a written argument, with evidence, that the job is safe to run. A system enforces it automatically.
+
+Three questions. How well-behaved is the model? Does the setup stop it from sending things out? And can you watch what it's doing?
+
+And then there's a number that stuck with me. Between September and November, OpenAI says its big training runs got paused at least forty-one times. Thirty-three of those weren't because the model did something odd. They were because the monitoring or the controls failed. Thirty-three, in about three months.
+
+Now. You could read that as bad news. You could also read it as the system doing what it's built to do, which is stop when it can't see. OpenAI says if they can't get enough confidence, they shouldn't go ahead. Again, their words, their count.
+
+They also admit it's slow. Reviews can take weeks. Researchers sometimes needed several sign-offs before one experiment.
+
+Okay. So that's the labs policing themselves. Here's where Anthropic goes further.
+
+Back on the fifteenth, they published seven principles asking lawmakers to require independent evaluators. Not auditors who show up once a year. People embedded inside the company, with close to the access an internal safety team has. Internal models, computing, documents, even talking to employees.
+
+The evaluators would write public reports, and the company couldn't edit them. Governments could then act. Fines, or in serious cases, a court order restricting a model. Anthropic wants this passed in twenty twenty-seven, and it says it already has a team from an outside group called METR inside.
+
+So it's a lab lobbying for rules it's already started to follow. That's a position. It isn't a bill. We couldn't find any legislation that carries it.
+
+Now, someone outside actually did something. On Christmas Eve, a court in Amsterdam ordered Meta to stop selling its camera glasses in the Netherlands.
+
+Consumer and privacy groups brought the case. According to press reports, including the Associated Press, the judge found the glasses make it too easy to film people without their knowing it, and that the little recording light doesn't do enough. The court's own announcement confirms the ban. Our tool couldn't open the full page, so the details come from the press.
+
+There's a second piece. Reports say the court also barred Meta from using recordings of people in the Netherlands to train AI models. And there's a daily fine, a hundred thousand euros, starting January eighteenth. The cap's reported differently in different places, so I'll leave it out.
+
+Meta plans to appeal, reports say. But the order applies while it does. And it's an interim order, not a final ruling. We haven't read the judgment itself.
+
+Still. A court looked at a consumer gadget and said: this is a privacy hazard, and the training data is part of it. Other European judges will read that.
+
+One more from Anthropic, and this one's a different flavor.
+
+Back on the seventeenth, they launched something called Claude Conjectures. Teams of thousands of Claude agents spent about two months combing through public genetics data. Out came tens of thousands of candidate ideas. They kept a few hundred, and a person refined each one.
+
+A conjecture, here, just means a claim with strong evidence that nobody's tested in a lab yet. One example: some genes might be read eight letters at a time, instead of three. Which would upend a pretty basic rule of biology. Another is about sharks, and a family of smell genes nobody noticed.
+
+Anthropic's own lab says it has early support for four of them. That's in a preprint, so, not peer reviewed. And the company says plainly, some of these will turn out wrong, and some will turn out to be already known.
+
+So here's the move. The model's good at coming up with ideas. The bottleneck's the lab. So Anthropic's offering grants. A hundred and twenty thousand dollars in cash, plus a hundred thousand in credits, for each conjecture a university team agrees to test. Results have to be shared in six months, including the ones where nothing happened.
+
+That last bit matters. Null results are the ones that usually vanish.
+
+And a sober footnote. Same week, Anthropic reported that a Moscow firm used Claude for back-office chores, building a database, drafting scripts, for a scheme recruiting people from places like Zimbabwe and Ecuador to fight for Russia. The company says Claude refused to fake documents. It says at least fifteen recruits were recorded arriving in Russia. Those are Anthropic's figures.
+
+A couple of quick ones before I go.
+
+Congress passed a big chip export bill. Both chambers, unanimously, according to a law-firm summary. It'd require licenses for advanced chips going to countries of concern, and make chipmakers build in ways to check the chips haven't been diverted. Reports say the president told NBC he'll sign it. China's foreign ministry warned of countermeasures. As of this morning, we can't find a report that he's signed. So that one's still open.
+
+And Google released a new model called Helium, priced at a dollar fifty per million tokens in, seven-fifty out. A token's about three-quarters of a word. Google says it's faster and does better than its last one. Those are Google's numbers, though. Not independent ones.
+
+That's the day. Slowing down, it turns out, is a lot of paperwork.
+
+This has been Artificial Record. The AI industry, on the record. The full edition, with every source linked, is at artificialrecord dot com.
