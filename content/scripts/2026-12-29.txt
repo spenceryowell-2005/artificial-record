@@ -1,0 +1,75 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Good morning. Today's about limits. Governments and courts are drawing lines around the chips, the servers, and the models themselves. And some of those lines are being drawn in surprising ways.
+
+Start with Washington.
+
+On Sunday, President Trump posted that he won't sign the chip-export bill Congress passed. He called it, quote, "not necessary," and said it does "serious damage" to the relationship with China. But he also said he'll let it become law anyway. Without his signature.
+
+Now, that's a turnaround. Last week he'd signaled he would sign it. On Tuesday he wouldn't commit. By Wednesday, he was telling the Wall Street Journal it could, quote, "likely cause a large-scale trade war." That's per CNBC, which is where we're getting all of this.
+
+So how does a bill the president doesn't like become law? Simple. The Constitution gives him ten days. If he neither signs nor vetoes, it goes through. That's it. He just doesn't spend the veto.
+
+And what's in it? Chips sold abroad would have to carry location-verification technology, or some other way to stop diversion. Penalties go up. Congress gets notified when certain chips are approved for sale to China. And Nvidia's more advanced Blackwell chips are barred from that market. It also limits how much the administration can do on its own.
+
+One thing we can't tell you is the exact date it takes effect. CNBC doesn't say when the bill was delivered. Some outlets say January first. We couldn't confirm that, so we're not saying it.
+
+China's Commerce Ministry has threatened retaliation. And CNBC says Beijing was reportedly weighing broader rare-earth export limits. Reportedly. Nothing announced.
+
+Markets noticed. The Dow closed down about a tenth of a percent. The Nasdaq, down a bit under four-tenths. CNBC lists the export bill as one reason, alongside a tech sell-off and tension after a U.S. strike on Cuba. It doesn't say how much each one mattered. After the bell, Nvidia was down almost three percent. Thin trading, though. Those can reverse.
+
+Okay. Second story. Same theme, different country.
+
+Monday, Singapore filed its first criminal charges against Megaspeed. That's the cloud company that used to be one of Nvidia's customers, and it's been tied to a chip-diversion investigation for a while.
+
+Here's what the charges actually say. According to The Next Web, prosecutors allege Megaspeed conspired to move five hundred seventy-six servers, with Nvidia chips inside, to another firm. Early 2024. Together they're worth about a hundred sixty-two million dollars.
+
+Now. What the charges don't say matters. They don't allege anything was smuggled to China. They're not about American export rules. Police haven't said where the servers are now. Megaspeed denies wrongdoing, and its lawyer asked for time to review. Next court date's February twenty-second.
+
+And a caution. That's one outlet's account. We couldn't get the court filing.
+
+So why bring it up next to the export bill? Because the bill makes tracking chips a legal duty. This case shows the other side. The people moving the physical boxes can end up in a courtroom over how they paperwork a transfer.
+
+Third. Google.
+
+On Sunday, DeepMind said it's started rolling out safeguards on Gemini, on the models it calls Carbon and Neon. The goal is to stop people using Gemini to break widely used encryption.
+
+Google says it expects this to touch only a small number of very specific requests. Defensive security work stays allowed. Teaching stays allowed. Moving code to quantum-resistant encryption stays allowed. And Google admits the safeguards may sometimes refuse harmless questions.
+
+Here's what's missing. No test results. No word on how well it works. No finish date for the rollout.
+
+It's worth noticing that Anthropic did something similar on December eighteenth. It said that starting with its next Opus model, it'll block research on how language models are pre-trained. So now two labs are fencing off whole topics. Not just obviously bad requests. Whole areas of expert work. Both say it'll sometimes catch innocent people. Which, if you're a cryptographer, is a thing you'd want to be able to appeal.
+
+Last one. China.
+
+Monday, China's top legislature started a first review of a draft AI law. Eighty-one articles. Six chapters. This is from Xinhua, which is the state news agency. So it's Beijing describing its own draft.
+
+The draft sets a tiered approach to governing AI. It calls for a national coordination body. And it sets legal liability for failing safety duties. For creating safety risks. For threatening the security of AI systems.
+
+What it doesn't give, at least in what's been published, is penalties. Or the definition of the tiers. Or what it means by "key AI technologies." Those are the parts companies will actually care about.
+
+And it's early. First reading. The session runs through December thirty-first. We haven't seen a vote date.
+
+Until now, China's regulated AI with narrow rules aimed at particular products. Generative AI services in twenty twenty-three. Labels on AI content in twenty twenty-five. This would be the first single law for the whole field, if it passes.
+
+Quick detour, because the money didn't stop.
+
+A Tokyo robotics-software company called Mujin announced a hundred sixty-eight million dollar round. Look at how it's built, though. Seventy million is equity. Ninety-eight million is debt, from Japanese lenders it doesn't name. That's more borrowing than selling shares. The company says the money goes to software that links robots, conveyors, and automated warehouses. It didn't give a valuation.
+
+Then there's Desert Ant Labs, which raised twenty-one million euros to build small models that run on your phone, not in the cloud. Their own numbers say moving one video feature off the cloud took the cost per video from twenty cents to nothing. Company figures. Not tested by anyone else.
+
+And a voice-agent startup called Avartha raised seven million dollars, led by Air Street Capital. It says its agent costs two dollars fifty an hour of conversation, and answers in under three hundred milliseconds. Again, its own claims. The post doesn't even name the founders.
+
+One more, on the open-model side. Z.ai put the weights for a model called GLM-5.4 on Hugging Face. Seven hundred fifty-four billion parameters. Parameters are the adjustable numbers inside a model, by the way. Z.ai says it performs like models two or three times its size. That's the vendor talking. The page shows no scores to back it up. And the license just says, quote, other. So if you're thinking of building on it, read the fine print first. There isn't any yet.
+
+So, that's the day. Limits. On chips, on servers, on what a model will help with, and on who's liable when it goes wrong. None of it settled yet.
+
+This has been Artificial Record. The AI industry, on the record. The full edition, with every source linked, is at artificialrecord dot com.
