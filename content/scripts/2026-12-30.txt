@@ -1,0 +1,67 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Today's theme is what AI companies hold, and what it costs them to hold it. Welcome to Artificial Record for December thirtieth.
+
+Start with Google. Because over Christmas, somebody got into one of its systems and copied some of its AI code.
+
+We know this because Alphabet told the SEC. It filed what's called an eight-K. That's the form a public company uses when something material happens, and this one used the item reserved for cybersecurity incidents.
+
+Here's what it says. On December twenty-fourth and twenty-fifth, someone broke into a cloud testing environment. That's a sandbox where Google runs its Gemini models before they go out to the public. The attacker used a weak spot involving an employee's login credential. And they walked away with copies of code for two models. Gemini Four Hydrogen, and Gemini Four Carbon.
+
+Google says it shut the access down. It says there's no sign anyone tampered with the models. No sign of an insider. No sign anyone touched customer data, user data, or training data. And it hasn't seen the attacker reach its other models, including ones it hasn't released yet.
+
+So that's the reassuring half.
+
+Now the other half. The filing says code. Just code. It doesn't say whether the model weights were taken. And weights are the thing. They're the long list of numbers that is, more or less, the trained model. Code is the recipe for how to run and build one. Weights are the finished dish. Those are not the same loss.
+
+It also doesn't say how much code. It doesn't say who did it. And it doesn't put a dollar figure on any of it. Google's working with law enforcement to find out who.
+
+So if you use Gemini, nothing in the filing says you need to do anything. What you'd want to watch for is a follow-up. Either a corrected filing, or a post from Google that says plainly whether weights were involved. Until then, that's an open question. And it's the one that matters.
+
+One more thing about this. The break-in wasn't at the front door. It was in a test environment. The place where models are tried out. Companies spend a lot of effort guarding the product. This is a reminder that the workshop is a target too.
+
+Okay. Second story. Money.
+
+The Financial Times reported on Monday that OpenAI is behind its own revenue targets for the fourth quarter. And that it burned thirteen and a half billion dollars in cash last quarter.
+
+Now, a caution. We couldn't open the FT's article. Paywall. So what we have is a summary of it from another site, and the numbers come from there. And there's a wrinkle. Some outlets describe that thirteen and a half billion as an operating loss, not cash burn. Those aren't the same thing, and we couldn't sort out which the FT meant. So hold that figure loosely.
+
+OpenAI hasn't confirmed any of it, as far as we could find.
+
+What's the scale? Thirteen and a half billion dollars, in about three months. That's roughly a hundred and fifty million dollars every day. Including weekends. Including today.
+
+The same summary says some investors doubt OpenAI can go public next year. And it says OpenAI's leadership has made revenue the top priority. Again, that's secondhand. But it fits the shape of the story. You commit to a huge amount of computing, and then your sales have to grow fast enough to pay for it.
+
+And that's the part that reaches beyond OpenAI. Plenty of data center builders, chip suppliers and lenders have tied their plans to it as a customer. So when the FT writes about OpenAI's cash, it's also writing about everyone connected to it.
+
+We'll say this plainly. The next real data point would be a filing or an official statement from OpenAI. Until then, this is reporting, and we couldn't read the original.
+
+Third. Something smaller, but it tells you where the money's going.
+
+A company called Exa announced it raised five hundred million dollars. Seven billion dollar valuation. Menlo Ventures led it. Exa runs a search service, but not for you and me. It's for AI agents, and for the developers building them. Instead of a person typing into a box, software sends a query and gets back clean data.
+
+Exa says more than a million developers and eight thousand companies use it. It names Cursor and Cognition as customers. Those are the company's own numbers. It didn't name other investors, and it didn't disclose revenue.
+
+So why care? Because an agent that can't look things up is stuck with whatever it learned in training. Somebody has to supply the current information. And investors are now putting real money behind the idea that supplying it is a business of its own. Separate from the models.
+
+Exa's also announced a flights product, covering more than thirty-seven million scheduled flights. And a finance product, with over two billion financial documents. Again, its figures.
+
+If you're building agents, the practical question is simple. How hard would it be to swap your search provider out? Worth knowing before you need to.
+
+Last, a quick word about Washington.
+
+Frank Pallone, who'll chair the House Energy and Commerce Committee once Democrats take over in January, said he wants to hold a hearing with the leaders of frontier AI companies. Early in the new Congress. That's from Bloomberg Government.
+
+Now. You may have seen sites today saying five CEOs have already agreed to testify on February ninth, Dario Amodei among them. We looked for a primary source. We didn't find one. Bloomberg Government said no names and no date had been released. So we're not treating that as confirmed.
+
+And a note on today's edition. It's lighter than usual. A number of stories were circulating that we couldn't trace back to the company or the agency involved, so we left them out. We'd rather be short than guess.
+
+That's Artificial Record. The AI industry, on the record. Everything we cited today, with links, is at artificialrecord.com. Talk to you tomorrow.
