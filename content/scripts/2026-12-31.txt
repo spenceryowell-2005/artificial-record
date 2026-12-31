@@ -1,0 +1,59 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Last day of the year. And today's story is about rules. The ones companies write for each other, and the ones governments write for everybody.
+
+Let's start with the first kind.
+
+The New York Times reported yesterday that engineers at SpaceX used Anthropic's Claude to help train Grok. Grok's the chatbot from SpaceX's AI unit. Now, I should say up front. I couldn't open the Times article. So what I've got is Reuters' summary of it, and a write-up from The Next Web. Keep that in mind.
+
+Here's what they say the Times found. The technique's called distillation. You take one model's answers, and you train another model on them. It's a shortcut. You skip some of the expensive part. And almost every AI lab forbids it in its terms of service. Anthropic's does.
+
+According to the Times, this went on for more than a year. Hundreds of people worked on it. One project aimed to collect a million Claude coding examples, and stopped at a hundred thousand. The Times says it talked to more than a dozen current and former employees.
+
+Reuters says Anthropic complained, and last month SpaceX shut off employee access. Staff were told it was disabled, effective immediately. And after an earlier cutoff back in January, some engineers allegedly kept going through personal accounts and outside services.
+
+Now. Neither company had commented to Reuters. So all of that is the Times' reporting. Not something either company has confirmed.
+
+But Elon Musk did respond. On X, a few hours later. And what he said is interesting. He said, quote, "they did not cut us off, I cut them off." He said it was over what he called tainted data. And he said Grok trains on about a hundred and thirty trillion tokens, so, his words, "some microscopic number of Anthropic coding examples is irrelevant."
+
+Notice what he didn't say. He didn't say it never happened. He argued about the size.
+
+And here's the part that makes this more than a spat. These two companies are tied together. Anthropic rents computing capacity from SpaceX. According to Anthropic's IPO filings, as Reuters describes them, it could pay SpaceX up to a hundred and twenty and a half billion dollars through 2029. That's a ceiling, by the way. Not what's been paid.
+
+The Next Web puts the monthly bill around three billion dollars, citing the Times. Gizmodo says about three point one, once everything's delivered. Neither company's confirmed either number.
+
+So picture it. A supplier, and its biggest customer. And the customer's engineers, allegedly, are copying the supplier's product. Both sides need each other. That's an awkward spot.
+
+Reuters says SpaceX shares fell more than three percent in morning trading after the story. I haven't checked that against market data, so take it as reported.
+
+Okay. That's the unwritten-rules story. Or, well. Written, but hard to enforce. Which is sort of the point.
+
+Now the other kind. Government rules.
+
+Tomorrow, January first, a new law takes effect. It's called the Export Controls Modernization Act of 2026. And it becomes law without the president's signature. He's said he won't sign it, but he's letting it through. CBS News quotes him calling it, quote, "a very dangerous and unnecessary act."
+
+We mentioned this bill yesterday, and we said the effective date wasn't clear. CBS now gives it. January first.
+
+What does it do? A few things. It tells the Commerce Department to refuse licenses for advanced AI chips to entities in China, and other countries of concern. CBS lists Belarus, Cuba, Iran, North Korea and Russia. Less advanced chips, like Nvidia's H200, can still be sold.
+
+It also says Commerce has to write final rules on remote access. That's renting computing power in a data center instead of buying the chips. It's been a common way around export limits. How broad those rules are will matter a lot.
+
+And within a year, exported data center chips and servers have to carry some way to verify they haven't been diverted. Penalties go up too. To one point two million dollars per violation. That's up from about three hundred and seventy-four thousand. And the government gets ten years to bring a case, instead of five.
+
+So here's why it matters. Until now, chip policy has mostly been a series of licensing decisions. Someone in an agency says yes, or no. This puts a ban in statute. A president can't easily undo it. That's a different kind of thing.
+
+What we don't know yet is the detail. The rules Commerce writes will decide how much it really bites. So that's the thing to watch.
+
+One more, quickly. Yesterday we covered Alphabet's filing with the SEC. Someone copied code for two Gemini models over Christmas. Today, we found nothing new from Alphabet. And the filing says code. It doesn't say weights. Weights are the trained numbers that make a model what it is. So that question's still open.
+
+And that's the edition. A lot of what's floating around the aggregator sites today, we couldn't trace back to anyone. So we left it out. Shorter day. That's on purpose.
+
+This has been Artificial Record. The AI industry, on the record. The full edition, with sources, is at artificialrecord.com. Happy new year.
