@@ -1,0 +1,47 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+New Year's Day. And the story today is rules that switch on when the calendar turns over. Some of them written down. One of them, not so much.
+
+So. Start with the written ones. As of today, several state AI laws are in effect. There's still no federal AI statute in this country, so these are the rules that actually apply.
+
+Colorado first. Two years ago the state passed a big law on high-risk AI. This year it threw most of that out and passed a smaller one. It's called Senate Bill 26-189, and it covers what the law calls automated decision-making technology. Which is software that helps decide whether you get a job, a loan, an apartment, insurance. Here's what changes. The companies that build the software have to hand the businesses using it real documentation. What it's for, what data it learned from, where it breaks. And if the software plays a part in turning you down, the business has to explain that part in plain language. Within thirty days. You can ask a person to take another look.
+
+Now. Here's the catch. Whether Colorado can actually enforce any of this is unclear. Elon Musk's xAI sued the state in April over the old law. The Justice Department jumped in. And according to law firm write-ups of the case, Colorado's attorney general agreed to hold off enforcing the old law or its replacement until a judge rules. We haven't seen a new lawsuit aimed at the new law. But Bloomberg Law says one could delay enforcement. So it's in effect on paper. Enforcement, that's a maybe.
+
+Then New York. The RAISE Act. This one's about the companies that build the biggest models. And New York has set up an office for it, inside its financial regulator. The governor's office says the biggest developers have to publish their safety plans, file regular risk assessments, and report a serious safety incident within seventy-two hours. Three days. That's not much time to figure out what just happened at your own company.
+
+And Bloomberg Law says California's new workplace laws start today too. One makes employers say when a mass layoff was caused by AI. Another limits using AI to watch workers, or guess at their moods. We couldn't open the California bill text, so that one's Bloomberg's reporting.
+
+Okay. Second story. The unwritten rule.
+
+This week a researcher took apart Anthropic's Claude Desktop app. The app you install on your computer. And found a hidden piece of code, encrypted, called Umber Finch. It only switches on under certain conditions, controlled from Anthropic's side. When it runs, it collects a lot about the machine. Hardware identifiers. Network settings. What security software you've got. Even how much you touched the keyboard and mouse over five seconds. Not what you typed. The researcher says they found no sign it read your chats.
+
+Anthropic's response, as reported by CyberInsider, came from an employee, Addy Osmani, on X. He said it was an experiment to catch people farming free accounts or reselling access. Quote, it didn't read your chats, and we've turned off the test. We couldn't open that post ourselves, so that's CyberInsider's account of it.
+
+Here's what's still open. How many people were affected. How long the data's kept. Whether you'd be told before something like this runs again. And the code's still inside the app, so it could be switched back on without an update.
+
+There's a second thing, too, and I'd be careful with it. Some users say they've found another tool in the app, from a fraud-detection company called Sift. We couldn't verify what it sends. What we can say is that Anthropic's own list of outside vendors does include Sift, for fraud and abuse detection. So the company uses them. What the app does with them, nobody's said.
+
+And look. Catching fraud is a real need. Nobody's arguing that. The argument is about telling people. If software on your laptop phones home about your hardware, you'd probably like to know.
+
+Third story. A follow-up from yesterday, on chips.
+
+A new export law starts its clock today. CBS News reports the Export Controls Modernization Act becomes law January first, without the president's signature. It tells the Commerce Department to refuse licenses for the most advanced AI chips going to China and other countries of concern.
+
+The interesting part is the deadlines. The law firm Sidley went through the bill. Within sixty days, the government has to write rules on who can rent computing power in a data center. Because that's been the loophole. You can't ship the chip, so you rent the chip. And Sidley's reading is that the new text reaches chips sitting inside the United States, which an earlier rule didn't. Penalties go up too. From about three hundred seventy-four thousand dollars a violation, to one point two million. And the government gets ten years to bring a case instead of five.
+
+Do the math from January first and sixty days lands around the start of March. That's our count, though. We haven't seen an official enactment record.
+
+One more, quickly. Tencent released the weights of a new model, Hy4.1 Flash. Weights, meaning the trained model itself, free to download. It's big, two hundred twenty billion parameters, but only twelve billion work at a time. Tencent says it completes about seventy-five percent of tasks on a computer-use test. That's Tencent's own number. Nobody's checked it.
+
+That's the edition. Not a lot came out today, it being a holiday. So we left out what we couldn't trace to a real source.
+
+This is Artificial Record. The full edition, with every source linked, is at artificialrecord.com.
