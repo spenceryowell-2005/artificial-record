@@ -1,0 +1,51 @@
+VOICE: onyx · MODEL: gpt-4o-mini-tts
+INSTRUCTIONS:
+Voice: a seasoned public radio host, mid-forties, talking to one person across a table. Not announcing. Not presenting.
+Pacing: Conversational and unhurried. Vary it — move a little quicker through familiar setup, slow down on figures and on the point of a sentence. Never metronomic.
+Breath and pauses: Breathe audibly before a new idea. Leave a real beat of silence at paragraph breaks — a full second, sometimes longer. Silence is not dead air.
+Inflection: Let sentences fall at the end. Do not hold pitch level and do not lift into the next line. Downward, settled, finished.
+Articulation: Relaxed, slightly soft. Let some consonants go. Do not over-enunciate — you are not reading a legal notice.
+Attitude: Interested, dry, faintly amused now and then. You find this genuinely interesting and you assume the listener does too. Never enthusiastic. Never selling. Never customer-service warm.
+Avoid: uniform rhythm, rising terminal inflection, announcer polish, any sense of performance.
+
+Here's the thread today. Data went places it shouldn't have, and the rules meant to track that are finally switching on. Good morning.
+
+Let's start with Anthropic. Yesterday we told you a researcher had found a hidden device check inside the Claude desktop app. Well, since then, the company has published its own notice. And it confirms the bigger part of the story.
+
+Here's what it says. Anthropic "unintentionally sent" the titles of people's chats, projects and artifacts to a vendor called Sift. Sift does fraud detection. Spotting fake accounts, that sort of thing. And in some limited cases, Anthropic says, it also sent phone location.
+
+Now, a chat title isn't the whole conversation. Anthropic says full conversations weren't shared. But titles are usually a short summary Claude writes. Sometimes they quote what you typed, word for word. So a title can be personal.
+
+And the dates are long. For the web app and the desktop app, Anthropic says titles went out from June of 2024 through December of 2026. That's two and a half years.
+
+Anthropic's own line is, quote, "Sift doesn't need all this data, and we shouldn't have sent it." It says it's fixing it, it's getting Sift to delete the data, and it's auditing what it sends to every other vendor.
+
+What we don't know. How many people. When the deletion's done. Anthropic's notice doesn't say. The Next Web reports an executive apologized on X, and that two users have sued over the device check. We haven't seen either of those firsthand, so weigh them accordingly.
+
+One more thing. The API, and Claude through Amazon, Google and Microsoft's clouds, were not affected, according to Anthropic. If your company buys it that way, that matters.
+
+So. That's one story about data moving quietly.
+
+Second story. SpaceX has opened a limited beta of Grok 5. It's their new model. Aimed at coding, engineering, knowledge work.
+
+And I want to be careful here, because every number comes from SpaceX. Their own post. They say Grok 5 beats Anthropic's Claude Opus 5.6 on a coding test, sixty-seven and a half percent to sixty-four. And on a test built from Tesla and SpaceX engineering work. They also say it costs about four dollars a task, against about fifteen and a half for Opus.
+
+But read the same table and it's less tidy. On a third-party index called Artificial Analysis, Grok 5 gets sixty. Opus gets sixty-five. On a hard-questions test, Opus wins by a lot. Seventy-six percent to sixty.
+
+So, cheaper, good at the tests they chose, behind on general reasoning. By their own account.
+
+And the safety numbers? They say a model card's coming. It isn't out. So those can't be checked yet. Which is worth sitting with, for a minute.
+
+Third. Rules. Illinois has a new law for the companies that build the biggest AI models. It took effect January first. It's called the Artificial Intelligence Safety Measures Act.
+
+It applies to developers who train above a very large threshold and earn more than five hundred million dollars a year. Those companies now have to file a disclosure with the state's emergency management agency. They report serious safety incidents within seventy-two hours. The attorney general enforces it, with fines up to a million dollars for a first violation.
+
+And here's the part that's different. Starting in 2028, those companies need independent outside audits. Law firm Skadden calls Illinois the first state to require that. Now, we got this from two law firm summaries. We didn't open the bill text. So hold it loosely.
+
+And then Washington. The Associated Press reports a House committee plans a hearing on February ninth. Five invitations. The heads of Anthropic, Google, Meta, OpenAI and SpaceX. Nobody's confirmed they'll show up, as far as we can tell. But if they do, with this week's news, the committee won't be short of questions.
+
+Quick one on China. Its top legislature got a draft AI law for a first reading on December twenty-eighth. Eighty-one articles. Tiers of oversight, and legal liability for safety failures. The text isn't public. So we can't tell you how the tiers work. And a lot of sites are saying public comment closes January twenty-ninth. We couldn't find an official notice, so we're not repeating it.
+
+Last thing. Markets were closed yesterday and they're closed today. One aggregator says Anthropic's stock fell nearly six percent on Thursday, and ties it to the Sift story. We couldn't confirm the cause. A single day can have a lot of reasons. And this is information, not advice.
+
+That's the day. It's Artificial Record, the AI industry, on the record. The full edition, with every source linked, is at artificialrecord.com.
